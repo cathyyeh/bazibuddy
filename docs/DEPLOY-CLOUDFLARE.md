@@ -21,9 +21,10 @@ npm run db:migrate                        # 依序套用 drizzle/0000–0008
 npx wrangler deploy                       # 取得 https://bazibuddy.<子網域>.workers.dev
 ```
 
-把 `wrangler.toml` 的 `BETTER_AUTH_URL` 改成實際網址後，設定秘密（不要寫進程式庫）：
+設定秘密（不要寫進程式庫）。`BETTER_AUTH_URL` 也用 Secret 設定，值為部署後的網址：
 
 ```sh
+npx wrangler secret put BETTER_AUTH_URL        # 例如 https://bazibuddy.<子網域>.workers.dev
 npx wrangler secret put BETTER_AUTH_SECRET     # openssl rand -hex 32 產生
 npx wrangler secret put GOOGLE_CLIENT_ID
 npx wrangler secret put GOOGLE_CLIENT_SECRET
