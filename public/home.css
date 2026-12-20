@@ -1,0 +1,40 @@
+body.home{
+ background:radial-gradient(ellipse at 6% 42%,#dfeaf5a6,transparent 49%),radial-gradient(ellipse at 95% 50%,#f7dfd383,transparent 48%),#faf9f6;
+ color:#172b40;min-height:100svh
+}
+.home header{padding-top:clamp(22px,4vh,54px);padding-bottom:0}
+.home .seal{background:#193750;border-radius:50%}
+.home .logo{font:750 24px/1.25 "PingFang TC","Microsoft JhengHei",sans-serif;letter-spacing:.035em}
+.home .logo b{font:680 23px/1.25 system-ui;letter-spacing:-.04em}
+.home main{display:block;max-width:900px;padding:0 22px 12px}
+.welcome{text-align:center;margin:clamp(18px,3vh,40px) 0 clamp(24px,4vh,46px)}
+.welcome h1{font-size:clamp(22px,2.25vw,32px);letter-spacing:.05em;line-height:1.5;margin:0;font-weight:600}
+.doors{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:clamp(12px,2.4vw,32px);margin:auto;max-width:clamp(660px,98vh,850px)}
+.door{
+ --ink:#163d66;--accent:#396d9d;--shade:#e5edf5;
+ padding:0;overflow:hidden;background:#fffdfa;color:var(--ink);
+ border:1px solid #202c3a15;border-radius:22px;
+ box-shadow:0 10px 35px #14273810,0 2px 6px #402d2008;
+ transition:transform .22s,box-shadow .22s;
+ container-type:inline-size
+}
+.door:last-child{--ink:#832e3a;--accent:#af4853;--shade:#f8e6df}
+.door:hover{background:#fffdfa;box-shadow:0 15px 44px #13283d22;transform:translateY(-4px)}
+.door:focus-visible{outline:3px solid var(--accent);outline-offset:4px}
+.bookArt{display:block;position:relative;isolation:isolate;width:100%;aspect-ratio:1/1.04;overflow:hidden;background:linear-gradient(160deg,#fff9ef 20%,var(--shade))}
+.bookArt img{position:absolute;display:block;width:247%;height:auto;max-width:none;left:-21%;top:-8%;mask-image:linear-gradient(to right,transparent 20.8%,black 26%);-webkit-mask-image:linear-gradient(to right,transparent 20.8%,black 26%)}
+.bookTitle{position:absolute;left:8%;top:6%;display:flex;align-items:center;flex-direction:column;gap:2cqw}
+.bookTitle i{font:normal 5cqw/1.3 Georgia;color:var(--accent)}
+.bookTitle strong{font:800 15.5cqw/1.14 "PingFang TC","Microsoft JhengHei",sans-serif;letter-spacing:.075em;writing-mode:vertical-rl}
+.bookFoot{display:flex;align-items:center;justify-content:space-between;padding:6cqw 5cqw;gap:6px}
+.bookFoot span{color:#42515e;text-align:left;font-size:clamp(14px,4cqw,17px);line-height:1.8}
+.bookFoot b{background:var(--ink);color:#fff;border-radius:30px;font-size:16px;padding:11px 5cqw;white-space:nowrap}
+.home footer,.home footer button{color:#586775}
+@media(max-width:700px){
+ .home main{padding:0 12px 14px}.home header{padding-top:8svh}.welcome{margin:4svh 0 5svh}
+ .door{border-radius:16px}.bookFoot{flex-direction:column;gap:4cqw;padding:7cqw 2cqw}
+ .bookFoot span{text-align:center;font-size:clamp(12px,3.65vw,16px)}
+ .bookFoot b{font-size:15px;padding:10px 0;width:85%}
+ .home footer{padding:10px 12px;font-size:12px}.home footer button{font-size:12px}
+}
+@media(prefers-reduced-motion:reduce){.door{transition:none}.door:hover{transform:none}}

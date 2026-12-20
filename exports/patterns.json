@@ -1,0 +1,4668 @@
+{
+  "classics": [
+    {
+      "key": "ZP01",
+      "url": "https://www.kaucim.ai/bazi/ziping-zhenquan/lun-yong-shen",
+      "body": {
+        "name": "食神生財",
+        "level": 1,
+        "status": "假設",
+        "domain": "none",
+        "target": "none",
+        "custom": "",
+        "source": "《子平真詮》論用神",
+        "text": "看食神的輸出能否接到財星。",
+        "question": "日主能否承擔？偏印是否牽制食神？",
+        "rules": [
+          {
+            "type": "month",
+            "mode": "all",
+            "layer": 0,
+            "a": "食神",
+            "b": ""
+          },
+          {
+            "type": "present",
+            "mode": "all",
+            "layer": 0,
+            "a": "財星",
+            "b": ""
+          }
+        ]
+      }
+    },
+    {
+      "key": "ZP02",
+      "url": "https://www.kaucim.ai/bazi/ziping-zhenquan/lun-yong-shen-cheng-bai-jiu-ying",
+      "body": {
+        "name": "財逢食生",
+        "level": 1,
+        "status": "假設",
+        "domain": "none",
+        "target": "none",
+        "custom": "",
+        "source": "《子平真詮》論用神成敗救應",
+        "text": "以財為主，從食神追查財的來源。",
+        "question": "身強與比肩的支持是否足夠？",
+        "rules": [
+          {
+            "type": "month",
+            "mode": "all",
+            "layer": 0,
+            "a": "財星",
+            "b": ""
+          },
+          {
+            "type": "present",
+            "mode": "all",
+            "layer": 0,
+            "a": "食神",
+            "b": ""
+          }
+        ]
+      }
+    },
+    {
+      "key": "ZP03",
+      "url": "https://www.kaucim.ai/bazi/ziping-zhenquan/lun-yong-shen",
+      "body": {
+        "name": "財生官",
+        "level": 1,
+        "status": "假設",
+        "domain": "none",
+        "target": "none",
+        "custom": "",
+        "source": "《子平真詮》論用神",
+        "text": "財為月令主題，查看官星是否能護財。",
+        "question": "官星是否有力，是否另受傷官牽制？",
+        "rules": [
+          {
+            "type": "month",
+            "mode": "all",
+            "layer": 0,
+            "a": "財星",
+            "b": ""
+          },
+          {
+            "type": "present",
+            "mode": "all",
+            "layer": 0,
+            "a": "正官",
+            "b": ""
+          }
+        ]
+      }
+    },
+    {
+      "key": "ZP04",
+      "url": "https://www.kaucim.ai/bazi/ziping-zhenquan/lun-yong-shen",
+      "body": {
+        "name": "正官逢財",
+        "level": 1,
+        "status": "假設",
+        "domain": "none",
+        "target": "none",
+        "custom": "",
+        "source": "《子平真詮》論用神",
+        "text": "官為主，財透作為官的生源。",
+        "question": "官星有沒有被合住或受到刑沖？",
+        "rules": [
+          {
+            "type": "month",
+            "mode": "all",
+            "layer": 0,
+            "a": "正官",
+            "b": ""
+          },
+          {
+            "type": "stem",
+            "mode": "all",
+            "layer": 0,
+            "a": "財星",
+            "b": ""
+          }
+        ]
+      }
+    },
+    {
+      "key": "ZP05",
+      "url": "https://www.kaucim.ai/bazi/ziping-zhenquan/lun-yong-shen",
+      "body": {
+        "name": "正官佩印",
+        "level": 1,
+        "status": "假設",
+        "domain": "none",
+        "target": "none",
+        "custom": "",
+        "source": "《子平真詮》論用神",
+        "text": "官生印，從官星角度看印的保護作用。",
+        "question": "財與印是否互相干擾？",
+        "rules": [
+          {
+            "type": "month",
+            "mode": "all",
+            "layer": 0,
+            "a": "正官",
+            "b": ""
+          },
+          {
+            "type": "present",
+            "mode": "all",
+            "layer": 0,
+            "a": "印星",
+            "b": ""
+          }
+        ]
+      }
+    },
+    {
+      "key": "ZP06",
+      "url": "https://www.kaucim.ai/bazi/ziping-zhenquan/lun-yong-shen",
+      "body": {
+        "name": "印綬用官",
+        "level": 1,
+        "status": "假設",
+        "domain": "none",
+        "target": "none",
+        "custom": "",
+        "source": "《子平真詮》論用神",
+        "text": "印為主，從官星尋找生印的支援。",
+        "question": "印本來是否已有餘？",
+        "rules": [
+          {
+            "type": "month",
+            "mode": "all",
+            "layer": 0,
+            "a": "印星",
+            "b": ""
+          },
+          {
+            "type": "present",
+            "mode": "all",
+            "layer": 0,
+            "a": "正官",
+            "b": ""
+          }
+        ]
+      }
+    },
+    {
+      "key": "ZP07",
+      "url": "https://www.kaucim.ai/bazi/ziping-zhenquan/lun-yong-shen-cheng-bai-jiu-ying",
+      "body": {
+        "name": "殺印相生",
+        "level": 1,
+        "status": "假設",
+        "domain": "none",
+        "target": "none",
+        "custom": "",
+        "source": "《子平真詮》論用神成敗救應",
+        "text": "印為主，七殺可作印的生源。",
+        "question": "印輕還是印重？若食神同見，是否改變制殺的作用？",
+        "rules": [
+          {
+            "type": "month",
+            "mode": "all",
+            "layer": 0,
+            "a": "印星",
+            "b": ""
+          },
+          {
+            "type": "present",
+            "mode": "all",
+            "layer": 0,
+            "a": "七殺",
+            "b": ""
+          }
+        ]
+      }
+    },
+    {
+      "key": "ZP08",
+      "url": "https://www.kaucim.ai/bazi/ziping-zhenquan/lun-yong-shen",
+      "body": {
+        "name": "食神制殺",
+        "level": 1,
+        "status": "假設",
+        "domain": "none",
+        "target": "none",
+        "custom": "",
+        "source": "《子平真詮》論用神",
+        "text": "七殺為主，查看食神能否牽制七殺。",
+        "question": "食神是否有力？財是否生殺，印是否制食？",
+        "rules": [
+          {
+            "type": "month",
+            "mode": "all",
+            "layer": 0,
+            "a": "七殺",
+            "b": ""
+          },
+          {
+            "type": "present",
+            "mode": "all",
+            "layer": 0,
+            "a": "食神",
+            "b": ""
+          }
+        ]
+      }
+    },
+    {
+      "key": "ZP09",
+      "url": "https://www.kaucim.ai/bazi/ziping-zhenquan/lun-yong-shen-cheng-bai-jiu-ying",
+      "body": {
+        "name": "傷官佩印",
+        "level": 1,
+        "status": "假設",
+        "domain": "none",
+        "target": "none",
+        "custom": "",
+        "source": "《子平真詮》論用神成敗救應",
+        "text": "用印約束傷官，藏印作為有根的初步線索。",
+        "question": "傷官是否旺？印與根是否同干，是否受財干擾？",
+        "rules": [
+          {
+            "type": "month",
+            "mode": "all",
+            "layer": 0,
+            "a": "傷官",
+            "b": ""
+          },
+          {
+            "type": "present",
+            "mode": "all",
+            "layer": 0,
+            "a": "印星",
+            "b": ""
+          },
+          {
+            "type": "hide",
+            "mode": "all",
+            "layer": 0,
+            "a": "印星",
+            "b": ""
+          }
+        ]
+      }
+    },
+    {
+      "key": "ZP10",
+      "url": "https://www.kaucim.ai/bazi/ziping-zhenquan/lun-yong-shen-cheng-bai-jiu-ying",
+      "body": {
+        "name": "傷官生財",
+        "level": 1,
+        "status": "假設",
+        "domain": "none",
+        "target": "none",
+        "custom": "",
+        "source": "《子平真詮》論用神成敗救應",
+        "text": "觀察傷官的力量能否轉入財星。",
+        "question": "是否同見七殺，或財星被合？",
+        "rules": [
+          {
+            "type": "month",
+            "mode": "all",
+            "layer": 0,
+            "a": "傷官",
+            "b": ""
+          },
+          {
+            "type": "present",
+            "mode": "all",
+            "layer": 0,
+            "a": "財星",
+            "b": ""
+          }
+        ]
+      }
+    },
+    {
+      "key": "ZP11",
+      "url": "https://www.kaucim.ai/bazi/ziping-zhenquan/lun-yong-shen-cheng-bai-jiu-ying",
+      "body": {
+        "name": "陽刃用官殺",
+        "level": 1,
+        "status": "假設",
+        "domain": "none",
+        "target": "none",
+        "custom": "",
+        "source": "《子平真詮》論用神成敗救應",
+        "text": "以陽干帝旺在月令作初篩，兼查財印。",
+        "question": "官殺是否有力，財印能否各司其職？",
+        "rules": [
+          {
+            "type": "main",
+            "mode": "all",
+            "layer": 0,
+            "a": "羊刃",
+            "b": ""
+          },
+          {
+            "type": "stem",
+            "mode": "all",
+            "layer": 0,
+            "a": "官殺",
+            "b": ""
+          },
+          {
+            "type": "stem",
+            "mode": "all",
+            "layer": 0,
+            "a": "財星",
+            "b": ""
+          },
+          {
+            "type": "stem",
+            "mode": "all",
+            "layer": 0,
+            "a": "印星",
+            "b": ""
+          },
+          {
+            "type": "present",
+            "mode": "not",
+            "layer": 0,
+            "a": "傷官",
+            "b": ""
+          }
+        ]
+      }
+    },
+    {
+      "key": "ZP12",
+      "url": "https://www.kaucim.ai/bazi/ziping-zhenquan/lun-yong-shen-cheng-bai-jiu-ying",
+      "body": {
+        "name": "建祿用官",
+        "level": 1,
+        "status": "假設",
+        "domain": "none",
+        "target": "none",
+        "custom": "",
+        "source": "《子平真詮》論用神成敗救應",
+        "text": "建祿時，查透出的正官是否兼有財印。",
+        "question": "傷官是否干擾，若有能否解救？",
+        "rules": [
+          {
+            "type": "main",
+            "mode": "all",
+            "layer": 0,
+            "a": "建祿",
+            "b": ""
+          },
+          {
+            "type": "stem",
+            "mode": "all",
+            "layer": 0,
+            "a": "正官",
+            "b": ""
+          },
+          {
+            "type": "present",
+            "mode": "all",
+            "layer": 0,
+            "a": "財星",
+            "b": ""
+          },
+          {
+            "type": "present",
+            "mode": "all",
+            "layer": 0,
+            "a": "印星",
+            "b": ""
+          }
+        ]
+      }
+    },
+    {
+      "key": "ZP13",
+      "url": "https://www.kaucim.ai/bazi/ziping-zhenquan/lun-yong-shen-cheng-bai-jiu-ying",
+      "body": {
+        "name": "建祿用財",
+        "level": 1,
+        "status": "假設",
+        "domain": "none",
+        "target": "none",
+        "custom": "",
+        "source": "《子平真詮》論用神成敗救應",
+        "text": "建祿時，查食傷能否引向透出的財星。",
+        "question": "財星是否有根，是否轉而生殺？",
+        "rules": [
+          {
+            "type": "main",
+            "mode": "all",
+            "layer": 0,
+            "a": "建祿",
+            "b": ""
+          },
+          {
+            "type": "stem",
+            "mode": "all",
+            "layer": 0,
+            "a": "財星",
+            "b": ""
+          },
+          {
+            "type": "present",
+            "mode": "all",
+            "layer": 0,
+            "a": "食傷",
+            "b": ""
+          }
+        ]
+      }
+    },
+    {
+      "key": "ZP14",
+      "url": "https://www.kaucim.ai/bazi/ziping-zhenquan/lun-yong-shen-cheng-bai-jiu-ying",
+      "body": {
+        "name": "食神逢梟",
+        "level": 1,
+        "status": "假設",
+        "domain": "none",
+        "target": "none",
+        "custom": "",
+        "source": "《子平真詮》論用神成敗救應",
+        "text": "檢查偏印是否牽制食神，先保留其他可能。",
+        "question": "是否有財制印，或有七殺改變用法？",
+        "rules": [
+          {
+            "type": "month",
+            "mode": "all",
+            "layer": 0,
+            "a": "食神",
+            "b": ""
+          },
+          {
+            "type": "present",
+            "mode": "all",
+            "layer": 0,
+            "a": "偏印",
+            "b": ""
+          }
+        ]
+      }
+    },
+    {
+      "key": "ZP15",
+      "url": "https://www.kaucim.ai/bazi/ziping-zhenquan/lun-yong-shen-cheng-bai-jiu-ying",
+      "body": {
+        "name": "官逢傷而透印",
+        "level": 1,
+        "status": "假設",
+        "domain": "none",
+        "target": "none",
+        "custom": "",
+        "source": "《子平真詮》論用神成敗救應",
+        "text": "官受傷官牽制時，再查透印能否制傷。",
+        "question": "印的力量、位置是否足以解救？",
+        "rules": [
+          {
+            "type": "month",
+            "mode": "all",
+            "layer": 0,
+            "a": "正官",
+            "b": ""
+          },
+          {
+            "type": "present",
+            "mode": "all",
+            "layer": 0,
+            "a": "傷官",
+            "b": ""
+          },
+          {
+            "type": "stem",
+            "mode": "all",
+            "layer": 0,
+            "a": "印星",
+            "b": ""
+          }
+        ]
+      }
+    },
+    {
+      "key": "ZP16",
+      "url": "https://www.kaucim.ai/bazi/ziping-zhenquan/lun-yong-shen-cheng-bai-jiu-ying",
+      "body": {
+        "name": "財逢劫而透食",
+        "level": 1,
+        "status": "假設",
+        "domain": "none",
+        "target": "none",
+        "custom": "",
+        "source": "《子平真詮》論用神成敗救應",
+        "text": "財遇劫財時，再查食神能否轉化比劫之力。",
+        "question": "食神是否受到偏印牽制？",
+        "rules": [
+          {
+            "type": "month",
+            "mode": "all",
+            "layer": 0,
+            "a": "財星",
+            "b": ""
+          },
+          {
+            "type": "present",
+            "mode": "all",
+            "layer": 0,
+            "a": "劫財",
+            "b": ""
+          },
+          {
+            "type": "stem",
+            "mode": "all",
+            "layer": 0,
+            "a": "食神",
+            "b": ""
+          }
+        ]
+      }
+    }
+  ],
+  "character": [
+    {
+      "pid": "ba218888-2222-4000-8000-000000000000",
+      "body": {
+        "level": 4,
+        "name": "甲木 · 大樹",
+        "text": "看重情義，喜歡把一件有意義的事做長久。答應了就會負責到底，計畫改變時，給自己一點轉彎的餘地。",
+        "status": "假設",
+        "source": "《圖解八字》。性格取象供自我觀察，非心理測驗。",
+        "question": "最近哪一次經驗符合這個描述？有沒有反例？",
+        "domain": "none",
+        "target": "none",
+        "custom": "",
+        "rules": [
+          {
+            "mode": "all",
+            "layer": 0,
+            "type": "dayStem",
+            "a": "甲",
+            "b": ""
+          }
+        ]
+      }
+    },
+    {
+      "pid": "ba218888-2222-4000-8000-000000000001",
+      "body": {
+        "level": 4,
+        "name": "乙木 · 花草",
+        "text": "容易察覺別人的難處，能調整說法來促成合作。表面隨和，對在意的人事卻有自己的堅持，容易多操心。",
+        "status": "假設",
+        "source": "《圖解八字》。性格取象供自我觀察，非心理測驗。",
+        "question": "最近哪一次經驗符合這個描述？有沒有反例？",
+        "domain": "none",
+        "target": "none",
+        "custom": "",
+        "rules": [
+          {
+            "mode": "all",
+            "layer": 0,
+            "type": "dayStem",
+            "a": "乙",
+            "b": ""
+          }
+        ]
+      }
+    },
+    {
+      "pid": "ba218888-2222-4000-8000-000000000002",
+      "body": {
+        "level": 4,
+        "name": "丙火 · 太陽",
+        "text": "有了好點子，往往想立刻說出來，邀大家一起行動。熱情容易帶動氣氛，但步調太快時，旁人可能以為你只求表現。先問問大家的想法，更能發揮號召力。",
+        "status": "假設",
+        "source": "《圖解八字》。性格取象供自我觀察，非心理測驗。",
+        "question": "最近哪一次經驗符合這個描述？有沒有反例？",
+        "domain": "none",
+        "target": "none",
+        "custom": "",
+        "rules": [
+          {
+            "mode": "all",
+            "layer": 0,
+            "type": "dayStem",
+            "a": "丙",
+            "b": ""
+          }
+        ]
+      }
+    },
+    {
+      "pid": "ba218888-2222-4000-8000-000000000003",
+      "body": {
+        "level": 4,
+        "name": "丁火 · 燈火",
+        "text": "常先安靜觀察，再把注意力放在細節上。熟悉環境後更能發揮，若反覆猜測對方心思，可以直接問一句來確認。",
+        "status": "假設",
+        "source": "《圖解八字》。性格取象供自我觀察，非心理測驗。",
+        "question": "最近哪一次經驗符合這個描述？有沒有反例？",
+        "domain": "none",
+        "target": "none",
+        "custom": "",
+        "rules": [
+          {
+            "mode": "all",
+            "layer": 0,
+            "type": "dayStem",
+            "a": "丁",
+            "b": ""
+          }
+        ]
+      }
+    },
+    {
+      "pid": "ba218888-2222-4000-8000-000000000004",
+      "body": {
+        "level": 4,
+        "name": "戊土 · 堤岸",
+        "text": "處事穩重，遇到混亂常先穩住局面。你重視承諾和實際結果，也可以讓別人分擔守住秩序的責任。",
+        "status": "假設",
+        "source": "《圖解八字》。性格取象供自我觀察，非心理測驗。",
+        "question": "最近哪一次經驗符合這個描述？有沒有反例？",
+        "domain": "none",
+        "target": "none",
+        "custom": "",
+        "rules": [
+          {
+            "mode": "all",
+            "layer": 0,
+            "type": "dayStem",
+            "a": "戊",
+            "b": ""
+          }
+        ]
+      }
+    },
+    {
+      "pid": "ba218888-2222-4000-8000-000000000005",
+      "body": {
+        "level": 4,
+        "name": "己土 · 田園",
+        "text": "擅長安排步驟、照顧細節，喜歡讓想法逐漸成形。遇到不按規矩的人，先弄清理由，有助減少疑慮。",
+        "status": "假設",
+        "source": "《圖解八字》。性格取象供自我觀察，非心理測驗。",
+        "question": "最近哪一次經驗符合這個描述？有沒有反例？",
+        "domain": "none",
+        "target": "none",
+        "custom": "",
+        "rules": [
+          {
+            "mode": "all",
+            "layer": 0,
+            "type": "dayStem",
+            "a": "己",
+            "b": ""
+          }
+        ]
+      }
+    },
+    {
+      "pid": "ba218888-2222-4000-8000-000000000006",
+      "body": {
+        "level": 4,
+        "name": "庚金 · 刀劍礦石",
+        "text": "面對不公平的事，容易挺身而出，喜歡直接處理問題。想贏的心很強，開口前留一點時間給對方解釋。",
+        "status": "假設",
+        "source": "《圖解八字》。性格取象供自我觀察，非心理測驗。",
+        "question": "最近哪一次經驗符合這個描述？有沒有反例？",
+        "domain": "none",
+        "target": "none",
+        "custom": "",
+        "rules": [
+          {
+            "mode": "all",
+            "layer": 0,
+            "type": "dayStem",
+            "a": "庚",
+            "b": ""
+          }
+        ]
+      }
+    },
+    {
+      "pid": "ba218888-2222-4000-8000-000000000007",
+      "body": {
+        "level": 4,
+        "name": "辛金 · 珠玉",
+        "text": "對品質、分寸和別人的感受很敏銳，也希望努力被看見。遇到批評時，試著把對作品的意見和自我評價分開。",
+        "status": "假設",
+        "source": "《圖解八字》。性格取象供自我觀察，非心理測驗。",
+        "question": "最近哪一次經驗符合這個描述？有沒有反例？",
+        "domain": "none",
+        "target": "none",
+        "custom": "",
+        "rules": [
+          {
+            "mode": "all",
+            "layer": 0,
+            "type": "dayStem",
+            "a": "辛",
+            "b": ""
+          }
+        ]
+      }
+    },
+    {
+      "pid": "ba218888-2222-4000-8000-000000000008",
+      "body": {
+        "level": 4,
+        "name": "壬水 · 江河",
+        "text": "能容納不同意見，遇到阻力常會換條路繼續前進。方向多的時候，記得確認誰負責最後收尾。",
+        "status": "假設",
+        "source": "《圖解八字》。性格取象供自我觀察，非心理測驗。",
+        "question": "最近哪一次經驗符合這個描述？有沒有反例？",
+        "domain": "none",
+        "target": "none",
+        "custom": "",
+        "rules": [
+          {
+            "mode": "all",
+            "layer": 0,
+            "type": "dayStem",
+            "a": "壬",
+            "b": ""
+          }
+        ]
+      }
+    },
+    {
+      "pid": "ba218888-2222-4000-8000-000000000009",
+      "body": {
+        "level": 4,
+        "name": "癸水 · 雨露",
+        "text": "習慣先觀察再行動，願意默默投入，也重視原則。若一直推敲同一件事，試著用一個小行動驗證猜想。",
+        "status": "假設",
+        "source": "《圖解八字》。性格取象供自我觀察，非心理測驗。",
+        "question": "最近哪一次經驗符合這個描述？有沒有反例？",
+        "domain": "none",
+        "target": "none",
+        "custom": "",
+        "rules": [
+          {
+            "mode": "all",
+            "layer": 0,
+            "type": "dayStem",
+            "a": "癸",
+            "b": ""
+          }
+        ]
+      }
+    },
+    {
+      "pid": "ba218888-2222-4000-8000-000000000010",
+      "body": {
+        "level": 4,
+        "name": "比肩明顯",
+        "text": "遇挫折會先回頭檢查自己的做法，有主見，也可能堅持親自完成。",
+        "status": "假設",
+        "source": "Buddy 本命觀察",
+        "question": "最近哪一次經驗符合這個描述？有沒有反例？",
+        "domain": "none",
+        "target": "none",
+        "custom": "",
+        "rules": [
+          {
+            "mode": "all",
+            "layer": 0,
+            "type": "prominent",
+            "a": "比肩",
+            "b": ""
+          }
+        ]
+      }
+    },
+    {
+      "pid": "ba218888-2222-4000-8000-000000000011",
+      "body": {
+        "level": 4,
+        "name": "劫財明顯",
+        "text": "願意走出去找人、替團隊爭取資源。合作能把事情做大，分工分潤要先談清楚。",
+        "status": "假設",
+        "source": "Buddy 本命觀察",
+        "question": "最近哪一次經驗符合這個描述？有沒有反例？",
+        "domain": "none",
+        "target": "none",
+        "custom": "",
+        "rules": [
+          {
+            "mode": "all",
+            "layer": 0,
+            "type": "prominent",
+            "a": "劫財",
+            "b": ""
+          }
+        ]
+      }
+    },
+    {
+      "pid": "ba218888-2222-4000-8000-000000000012",
+      "body": {
+        "level": 4,
+        "name": "食神明顯",
+        "text": "喜歡用作品或實作表達感受，能按自己的節奏打磨細節。",
+        "status": "假設",
+        "source": "《圖解八字》。性格取象供自我觀察，非心理測驗。",
+        "question": "最近哪一次經驗符合這個描述？有沒有反例？",
+        "domain": "none",
+        "target": "none",
+        "custom": "",
+        "rules": [
+          {
+            "mode": "all",
+            "layer": 0,
+            "type": "prominent",
+            "a": "食神",
+            "b": ""
+          }
+        ]
+      }
+    },
+    {
+      "pid": "ba218888-2222-4000-8000-000000000013",
+      "body": {
+        "level": 4,
+        "name": "傷官明顯",
+        "text": "很快說出喜惡，也敢挑戰舊做法。指出問題時，附上一個替代方案更容易被聽見。",
+        "status": "假設",
+        "source": "《圖解八字》。性格取象供自我觀察，非心理測驗。",
+        "question": "最近哪一次經驗符合這個描述？有沒有反例？",
+        "domain": "none",
+        "target": "none",
+        "custom": "",
+        "rules": [
+          {
+            "mode": "all",
+            "layer": 0,
+            "type": "prominent",
+            "a": "傷官",
+            "b": ""
+          }
+        ]
+      }
+    },
+    {
+      "pid": "ba218888-2222-4000-8000-000000000014",
+      "body": {
+        "level": 4,
+        "name": "偏財明顯",
+        "text": "對可用資源和機會敏感，喜歡先試再調整，適合先為嘗試訂出上限。",
+        "status": "假設",
+        "source": "《圖解八字》。性格取象供自我觀察，非心理測驗。",
+        "question": "最近哪一次經驗符合這個描述？有沒有反例？",
+        "domain": "none",
+        "target": "none",
+        "custom": "",
+        "rules": [
+          {
+            "mode": "all",
+            "layer": 0,
+            "type": "prominent",
+            "a": "偏財",
+            "b": ""
+          }
+        ]
+      }
+    },
+    {
+      "pid": "ba218888-2222-4000-8000-000000000015",
+      "body": {
+        "level": 4,
+        "name": "正財明顯",
+        "text": "習慣把投入和成果算清楚，喜歡一步步累積看得見的成績。",
+        "status": "假設",
+        "source": "《圖解八字》。性格取象供自我觀察，非心理測驗。",
+        "question": "最近哪一次經驗符合這個描述？有沒有反例？",
+        "domain": "none",
+        "target": "none",
+        "custom": "",
+        "rules": [
+          {
+            "mode": "all",
+            "layer": 0,
+            "type": "prominent",
+            "a": "正財",
+            "b": ""
+          }
+        ]
+      }
+    },
+    {
+      "pid": "ba218888-2222-4000-8000-000000000016",
+      "body": {
+        "level": 4,
+        "name": "七殺明顯",
+        "text": "面對壓力常主動接手，先判斷最急的事，再決定怎麼做。也要確認自己有足夠的權限。",
+        "status": "假設",
+        "source": "《圖解八字》。性格取象供自我觀察，非心理測驗。",
+        "question": "最近哪一次經驗符合這個描述？有沒有反例？",
+        "domain": "none",
+        "target": "none",
+        "custom": "",
+        "rules": [
+          {
+            "mode": "all",
+            "layer": 0,
+            "type": "prominent",
+            "a": "七殺",
+            "b": ""
+          }
+        ]
+      }
+    },
+    {
+      "pid": "ba218888-2222-4000-8000-000000000017",
+      "body": {
+        "level": 4,
+        "name": "正官明顯",
+        "text": "在意規則是否公平，願意協調分工，做決定前傾向先確認責任邊界。",
+        "status": "假設",
+        "source": "《圖解八字》。性格取象供自我觀察，非心理測驗。",
+        "question": "最近哪一次經驗符合這個描述？有沒有反例？",
+        "domain": "none",
+        "target": "none",
+        "custom": "",
+        "rules": [
+          {
+            "mode": "all",
+            "layer": 0,
+            "type": "prominent",
+            "a": "正官",
+            "b": ""
+          }
+        ]
+      }
+    },
+    {
+      "pid": "ba218888-2222-4000-8000-000000000018",
+      "body": {
+        "level": 4,
+        "name": "偏印明顯",
+        "text": "善於從零散線索找出另一種解釋，獨自想清楚後，最好再用實例檢查。",
+        "status": "假設",
+        "source": "《圖解八字》。性格取象供自我觀察，非心理測驗。",
+        "question": "最近哪一次經驗符合這個描述？有沒有反例？",
+        "domain": "none",
+        "target": "none",
+        "custom": "",
+        "rules": [
+          {
+            "mode": "all",
+            "layer": 0,
+            "type": "prominent",
+            "a": "偏印",
+            "b": ""
+          }
+        ]
+      }
+    },
+    {
+      "pid": "ba218888-2222-4000-8000-000000000019",
+      "body": {
+        "level": 4,
+        "name": "正印明顯",
+        "text": "喜歡先理解脈絡，再把學到的方法分享給別人。資料足夠時，可以先做一次小規模實驗。",
+        "status": "假設",
+        "source": "《圖解八字》。性格取象供自我觀察，非心理測驗。",
+        "question": "最近哪一次經驗符合這個描述？有沒有反例？",
+        "domain": "none",
+        "target": "none",
+        "custom": "",
+        "rules": [
+          {
+            "mode": "all",
+            "layer": 0,
+            "type": "prominent",
+            "a": "正印",
+            "b": ""
+          }
+        ]
+      }
+    },
+    {
+      "pid": "ba218888-2222-4000-8000-000000000020",
+      "body": {
+        "level": 4,
+        "name": "七殺與正印並見",
+        "text": "碰到有壓力的任務，你可能一邊接下責任，一邊找有經驗的人或可靠的方法，讓團隊有章可循。",
+        "status": "假設",
+        "source": "Buddy 本命觀察",
+        "question": "最近哪一次經驗符合這個描述？有沒有反例？",
+        "domain": "none",
+        "target": "none",
+        "custom": "",
+        "rules": [
+          {
+            "mode": "all",
+            "layer": 0,
+            "type": "prominent",
+            "a": "七殺",
+            "b": ""
+          },
+          {
+            "mode": "all",
+            "layer": 0,
+            "type": "prominent",
+            "a": "正印",
+            "b": ""
+          }
+        ]
+      }
+    },
+    {
+      "pid": "ba218888-2222-4000-8000-000000000021",
+      "body": {
+        "level": 4,
+        "name": "比劫多",
+        "text": "你可能既想自己拿主意，又很在意同伴能否一起前進。合作前先說好分工，能減少彼此搶著做。",
+        "status": "假設",
+        "source": "Buddy 本命觀察",
+        "question": "最近哪一次經驗符合這個描述？有沒有反例？",
+        "domain": "none",
+        "target": "none",
+        "custom": "",
+        "rules": [
+          {
+            "mode": "all",
+            "layer": 0,
+            "type": "godCount",
+            "a": "比劫",
+            "b": "至少2柱"
+          }
+        ]
+      }
+    },
+    {
+      "pid": "ba218888-2222-4000-8000-000000000022",
+      "body": {
+        "level": 4,
+        "name": "傷官透出",
+        "text": "遇到不合理的做法，你可能當場就會點出來。先問對方想解決什麼，再提改法，能讓直率變成助力。",
+        "status": "假設",
+        "source": "Buddy 本命觀察",
+        "question": "最近哪一次經驗符合這個描述？有沒有反例？",
+        "domain": "none",
+        "target": "none",
+        "custom": "",
+        "rules": [
+          {
+            "mode": "all",
+            "layer": 0,
+            "type": "stem",
+            "a": "傷官",
+            "b": ""
+          }
+        ]
+      }
+    },
+    {
+      "pid": "ba218888-2222-4000-8000-000000000023",
+      "body": {
+        "level": 4,
+        "name": "桃花較多",
+        "text": "你可能很快察覺氣氛變化。回想在群體裡，自己是否經常扮演牽線的人？",
+        "status": "假設",
+        "source": "Buddy 本命觀察",
+        "question": "最近哪一次經驗符合這個描述？有沒有反例？",
+        "domain": "none",
+        "target": "none",
+        "custom": "",
+        "rules": [
+          {
+            "mode": "all",
+            "layer": 0,
+            "type": "branchCount",
+            "a": "桃花",
+            "b": "至少2個"
+          }
+        ]
+      }
+    },
+    {
+      "pid": "ba218888-2222-4000-8000-000000000024",
+      "body": {
+        "level": 4,
+        "name": "驛馬較多",
+        "text": "你可能在換環境或跨領域時更有精神。回想最近的一次轉換，什麼讓你想動起來？",
+        "status": "假設",
+        "source": "Buddy 本命觀察",
+        "question": "最近哪一次經驗符合這個描述？有沒有反例？",
+        "domain": "none",
+        "target": "none",
+        "custom": "",
+        "rules": [
+          {
+            "mode": "all",
+            "layer": 0,
+            "type": "branchCount",
+            "a": "驛馬",
+            "b": "至少2個"
+          }
+        ]
+      }
+    },
+    {
+      "pid": "ba218888-2222-4000-8000-000000000025",
+      "body": {
+        "level": 4,
+        "name": "庫較多",
+        "text": "你可能喜歡把經驗、物品或資源留待日後使用。哪些累積已經可以拿出來分享？",
+        "status": "假設",
+        "source": "Buddy 本命觀察",
+        "question": "最近哪一次經驗符合這個描述？有沒有反例？",
+        "domain": "none",
+        "target": "none",
+        "custom": "",
+        "rules": [
+          {
+            "mode": "all",
+            "layer": 0,
+            "type": "branchCount",
+            "a": "庫",
+            "b": "至少2個"
+          }
+        ]
+      }
+    }
+  ],
+  "occupation": [
+    {
+      "pid": "bad10000-5555-4000-8000-000000000000",
+      "body": {
+        "name": "木 · 出版、林業與園藝",
+        "text": "可以從編輯出版、林業或園藝找方向。想想你喜歡的是培育、整理，還是把成果介紹給別人？",
+        "question": "這類產業的日常工作，哪一件你願意持續做？",
+        "source": "課堂講義〈五行職業、財官與象法〉，篩選條件及職務為 Buddy 延伸",
+        "status": "假設",
+        "level": 5,
+        "domain": "none",
+        "target": "none",
+        "custom": "",
+        "rules": [
+          {
+            "mode": "any",
+            "type": "element",
+            "layer": 0,
+            "a": "木",
+            "b": "日主五行"
+          },
+          {
+            "mode": "any",
+            "type": "element",
+            "layer": 0,
+            "a": "木",
+            "b": "出現最多（含並列）"
+          }
+        ]
+      }
+    },
+    {
+      "pid": "bad10000-5555-4000-8000-000000000001",
+      "body": {
+        "name": "火 · 教育、媒體與電子",
+        "text": "可比較教育、媒體、電子與電力產業。你更想傳達知識、製作內容，還是處理訊號與設備？",
+        "question": "這類產業的日常工作，哪一件你願意持續做？",
+        "source": "課堂講義〈五行職業、財官與象法〉，篩選條件及職務為 Buddy 延伸",
+        "status": "假設",
+        "level": 5,
+        "domain": "none",
+        "target": "none",
+        "custom": "",
+        "rules": [
+          {
+            "mode": "any",
+            "type": "element",
+            "layer": 0,
+            "a": "火",
+            "b": "日主五行"
+          },
+          {
+            "mode": "any",
+            "type": "element",
+            "layer": 0,
+            "a": "火",
+            "b": "出現最多（含並列）"
+          }
+        ]
+      }
+    },
+    {
+      "pid": "bad10000-5555-4000-8000-000000000002",
+      "body": {
+        "name": "土 · 建築、房地產與倉儲",
+        "text": "可從建築、房地產或倉儲物流探索。喜歡規劃空間，可以了解建築設計與開發；喜歡把人和物安排妥當，可以試試工程管理或倉儲營運。",
+        "question": "這類產業的日常工作，哪一件你願意持續做？",
+        "source": "課堂講義〈五行職業、財官與象法〉，篩選條件及職務為 Buddy 延伸",
+        "status": "假設",
+        "level": 5,
+        "domain": "none",
+        "target": "none",
+        "custom": "",
+        "rules": [
+          {
+            "mode": "any",
+            "type": "element",
+            "layer": 0,
+            "a": "土",
+            "b": "日主五行"
+          },
+          {
+            "mode": "any",
+            "type": "element",
+            "layer": 0,
+            "a": "土",
+            "b": "出現最多（含並列）"
+          }
+        ]
+      }
+    },
+    {
+      "pid": "bad10000-5555-4000-8000-000000000003",
+      "body": {
+        "name": "金 · 精密製造、珠寶與金融",
+        "text": "可探索精密製造、珠寶加工或金融。先比較檢查工藝品質與審核數字風險，哪種工作更能讓你專注？",
+        "question": "這類產業的日常工作，哪一件你願意持續做？",
+        "source": "課堂講義〈五行職業、財官與象法〉，篩選條件及職務為 Buddy 延伸",
+        "status": "假設",
+        "level": 5,
+        "domain": "none",
+        "target": "none",
+        "custom": "",
+        "rules": [
+          {
+            "mode": "any",
+            "type": "element",
+            "layer": 0,
+            "a": "金",
+            "b": "日主五行"
+          },
+          {
+            "mode": "any",
+            "type": "element",
+            "layer": 0,
+            "a": "金",
+            "b": "出現最多（含並列）"
+          }
+        ]
+      }
+    },
+    {
+      "pid": "bad10000-5555-4000-8000-000000000004",
+      "body": {
+        "name": "水 · 水利、水產與餐飲",
+        "text": "可從水利工程、水產、飲料或餐飲切入。你更喜歡解決供應與調度問題，還是開發產品、接觸顧客？",
+        "question": "這類產業的日常工作，哪一件你願意持續做？",
+        "source": "課堂講義〈五行職業、財官與象法〉，篩選條件及職務為 Buddy 延伸",
+        "status": "假設",
+        "level": 5,
+        "domain": "none",
+        "target": "none",
+        "custom": "",
+        "rules": [
+          {
+            "mode": "any",
+            "type": "element",
+            "layer": 0,
+            "a": "水",
+            "b": "日主五行"
+          },
+          {
+            "mode": "any",
+            "type": "element",
+            "layer": 0,
+            "a": "水",
+            "b": "出現最多（含並列）"
+          }
+        ]
+      }
+    },
+    {
+      "pid": "bad10000-5555-4000-8000-000000000010",
+      "body": {
+        "name": "木火通明候選 · 教職",
+        "text": "可優先試試教職、企業培訓或課程設計。把複雜概念整理成有順序的說明，再用例子帶人理解，是這幾種工作的共通點。",
+        "question": "試教十分鐘後，你最享受備課、講解，還是回答問題？",
+        "source": "使用者示例，Buddy 簡化初篩，尚未核定成格",
+        "status": "假設",
+        "level": 5,
+        "domain": "none",
+        "target": "none",
+        "custom": "",
+        "rules": [
+          {
+            "mode": "all",
+            "type": "element",
+            "layer": 0,
+            "a": "木",
+            "b": "日主五行"
+          },
+          {
+            "mode": "all",
+            "type": "element",
+            "layer": 0,
+            "a": "木",
+            "b": "地支本氣可見"
+          },
+          {
+            "mode": "all",
+            "type": "element",
+            "layer": 0,
+            "a": "火",
+            "b": "年、月或時干透出"
+          }
+        ]
+      }
+    },
+    {
+      "pid": "bad10000-5555-4000-8000-000000000020",
+      "body": {
+        "name": "正印格 · 職務取向",
+        "text": "把方法教給別人，可比較教師、培訓師與教材編輯。",
+        "question": "回想一次類似任務，你享受過程還是只想完成它？",
+        "source": "Buddy 依格局取象延伸的職業假設",
+        "status": "假設",
+        "level": 5,
+        "domain": "none",
+        "target": "none",
+        "custom": "",
+        "rules": [
+          {
+            "mode": "all",
+            "type": "main",
+            "layer": 0,
+            "a": "正印格",
+            "b": ""
+          }
+        ]
+      }
+    },
+    {
+      "pid": "bad10000-5555-4000-8000-000000000021",
+      "body": {
+        "name": "偏印格 · 職務取向",
+        "text": "從不同資料找出新解法，可比較研究員、策略顧問與產品研發。",
+        "question": "回想一次類似任務，你享受過程還是只想完成它？",
+        "source": "Buddy 依格局取象延伸的職業假設",
+        "status": "假設",
+        "level": 5,
+        "domain": "none",
+        "target": "none",
+        "custom": "",
+        "rules": [
+          {
+            "mode": "all",
+            "type": "main",
+            "layer": 0,
+            "a": "偏印格",
+            "b": ""
+          }
+        ]
+      }
+    },
+    {
+      "pid": "bad10000-5555-4000-8000-000000000022",
+      "body": {
+        "name": "正官格 · 職務取向",
+        "text": "把規範變成團隊能執行的流程，可探索法遵、行政或營運管理。",
+        "question": "回想一次類似任務，你享受過程還是只想完成它？",
+        "source": "Buddy 依格局取象延伸的職業假設",
+        "status": "假設",
+        "level": 5,
+        "domain": "none",
+        "target": "none",
+        "custom": "",
+        "rules": [
+          {
+            "mode": "all",
+            "type": "main",
+            "layer": 0,
+            "a": "正官格",
+            "b": ""
+          }
+        ]
+      }
+    },
+    {
+      "pid": "bad10000-5555-4000-8000-000000000023",
+      "body": {
+        "name": "七殺格 · 職務取向",
+        "text": "遇到時程緊迫的問題時，試試專案負責人、現場主管或危機應變工作。",
+        "question": "回想一次類似任務，你享受過程還是只想完成它？",
+        "source": "Buddy 依格局取象延伸的職業假設",
+        "status": "假設",
+        "level": 5,
+        "domain": "none",
+        "target": "none",
+        "custom": "",
+        "rules": [
+          {
+            "mode": "all",
+            "type": "main",
+            "layer": 0,
+            "a": "七殺格",
+            "b": ""
+          }
+        ]
+      }
+    },
+    {
+      "pid": "bad10000-5555-4000-8000-000000000024",
+      "body": {
+        "name": "正財格 · 職務取向",
+        "text": "如果喜歡逐筆核對成本與進度，可探索會計、採購或預算管理。",
+        "question": "回想一次類似任務，你享受過程還是只想完成它？",
+        "source": "Buddy 依格局取象延伸的職業假設",
+        "status": "假設",
+        "level": 5,
+        "domain": "none",
+        "target": "none",
+        "custom": "",
+        "rules": [
+          {
+            "mode": "all",
+            "type": "main",
+            "layer": 0,
+            "a": "正財格",
+            "b": ""
+          }
+        ]
+      }
+    },
+    {
+      "pid": "bad10000-5555-4000-8000-000000000025",
+      "body": {
+        "name": "偏財格 · 職務取向",
+        "text": "把外部資源組合成合作機會，可試商務開發、通路經營或業務。",
+        "question": "回想一次類似任務，你享受過程還是只想完成它？",
+        "source": "Buddy 依格局取象延伸的職業假設",
+        "status": "假設",
+        "level": 5,
+        "domain": "none",
+        "target": "none",
+        "custom": "",
+        "rules": [
+          {
+            "mode": "all",
+            "type": "main",
+            "layer": 0,
+            "a": "偏財格",
+            "b": ""
+          }
+        ]
+      }
+    },
+    {
+      "pid": "bad10000-5555-4000-8000-000000000026",
+      "body": {
+        "name": "食神格 · 職務取向",
+        "text": "把專長做成別人能使用的成品，可比較產品設計、教學與內容製作。",
+        "question": "回想一次類似任務，你享受過程還是只想完成它？",
+        "source": "Buddy 依格局取象延伸的職業假設",
+        "status": "假設",
+        "level": 5,
+        "domain": "none",
+        "target": "none",
+        "custom": "",
+        "rules": [
+          {
+            "mode": "all",
+            "type": "main",
+            "layer": 0,
+            "a": "食神格",
+            "b": ""
+          }
+        ]
+      }
+    },
+    {
+      "pid": "bad10000-5555-4000-8000-000000000027",
+      "body": {
+        "name": "傷官格 · 職務取向",
+        "text": "找出舊方法的問題並提出改法，可試創意企劃、產品改良或評論寫作。",
+        "question": "回想一次類似任務，你享受過程還是只想完成它？",
+        "source": "Buddy 依格局取象延伸的職業假設",
+        "status": "假設",
+        "level": 5,
+        "domain": "none",
+        "target": "none",
+        "custom": "",
+        "rules": [
+          {
+            "mode": "all",
+            "type": "main",
+            "layer": 0,
+            "a": "傷官格",
+            "b": ""
+          }
+        ]
+      }
+    },
+    {
+      "pid": "bad10000-5555-4000-8000-000000000028",
+      "body": {
+        "name": "建祿 · 職務取向",
+        "text": "想獨立決定工作節奏，可探索專業顧問、技術負責人或自主經營。",
+        "question": "回想一次類似任務，你享受過程還是只想完成它？",
+        "source": "Buddy 依格局取象延伸的職業假設",
+        "status": "假設",
+        "level": 5,
+        "domain": "none",
+        "target": "none",
+        "custom": "",
+        "rules": [
+          {
+            "mode": "all",
+            "type": "main",
+            "layer": 0,
+            "a": "建祿",
+            "b": ""
+          }
+        ]
+      }
+    },
+    {
+      "pid": "bad10000-5555-4000-8000-000000000029",
+      "body": {
+        "name": "羊刃 · 職務取向",
+        "text": "喜歡在現場快速決策，可探索工程領班、營運調度或應變管理。",
+        "question": "回想一次類似任務，你享受過程還是只想完成它？",
+        "source": "Buddy 依格局取象延伸的職業假設",
+        "status": "假設",
+        "level": 5,
+        "domain": "none",
+        "target": "none",
+        "custom": "",
+        "rules": [
+          {
+            "mode": "all",
+            "type": "main",
+            "layer": 0,
+            "a": "羊刃",
+            "b": ""
+          }
+        ]
+      }
+    },
+    {
+      "pid": "bad10000-5555-4000-8000-000000000030",
+      "body": {
+        "name": "陰刃 · 職務取向",
+        "text": "善於在限制下持續推進時，可探索專案執行、技術督導或流程改善。",
+        "question": "回想一次類似任務，你享受過程還是只想完成它？",
+        "source": "Buddy 依格局取象延伸的職業假設",
+        "status": "假設",
+        "level": 5,
+        "domain": "none",
+        "target": "none",
+        "custom": "",
+        "rules": [
+          {
+            "mode": "all",
+            "type": "main",
+            "layer": 0,
+            "a": "陰刃",
+            "b": ""
+          }
+        ]
+      }
+    },
+    {
+      "pid": "bad10000-5555-4000-8000-000000000040",
+      "body": {
+        "name": "食神制殺 · 工作方式",
+        "text": "將壓力拆成可解的步驟，可試技術專案管理、工程改善或問題排除。",
+        "question": "哪次經驗能支持或推翻這個方向？",
+        "source": "Buddy 依格局取象延伸的職業假設",
+        "status": "假設",
+        "level": 5,
+        "domain": "none",
+        "target": "none",
+        "custom": "",
+        "rules": [
+          {
+            "mode": "all",
+            "type": "pattern",
+            "layer": 0,
+            "a": "食神制殺",
+            "b": ""
+          }
+        ]
+      }
+    },
+    {
+      "pid": "bad10000-5555-4000-8000-000000000041",
+      "body": {
+        "name": "殺印相生 · 工作方式",
+        "text": "把高壓任務整理成團隊能用的方法，可探索風險管理、營運督導或技術培訓。",
+        "question": "哪次經驗能支持或推翻這個方向？",
+        "source": "Buddy 依格局取象延伸的職業假設",
+        "status": "假設",
+        "level": 5,
+        "domain": "none",
+        "target": "none",
+        "custom": "",
+        "rules": [
+          {
+            "mode": "all",
+            "type": "pattern",
+            "layer": 0,
+            "a": "殺印相生",
+            "b": ""
+          }
+        ]
+      }
+    },
+    {
+      "pid": "bad10000-5555-4000-8000-000000000042",
+      "body": {
+        "name": "官印相生 · 工作方式",
+        "text": "把制度講清楚並帶人上手，可試教務、公共行政或內部培訓。",
+        "question": "哪次經驗能支持或推翻這個方向？",
+        "source": "Buddy 依格局取象延伸的職業假設",
+        "status": "假設",
+        "level": 5,
+        "domain": "none",
+        "target": "none",
+        "custom": "",
+        "rules": [
+          {
+            "mode": "all",
+            "type": "pattern",
+            "layer": 0,
+            "a": "官印相生",
+            "b": ""
+          }
+        ]
+      }
+    },
+    {
+      "pid": "bad10000-5555-4000-8000-000000000043",
+      "body": {
+        "name": "傷官配印 · 工作方式",
+        "text": "把新提案寫成有根據、能教人的內容，可探索研究、課程開發或專業講師。",
+        "question": "哪次經驗能支持或推翻這個方向？",
+        "source": "Buddy 依格局取象延伸的職業假設",
+        "status": "假設",
+        "level": 5,
+        "domain": "none",
+        "target": "none",
+        "custom": "",
+        "rules": [
+          {
+            "mode": "all",
+            "type": "pattern",
+            "layer": 0,
+            "a": "傷官配印",
+            "b": ""
+          }
+        ]
+      }
+    },
+    {
+      "pid": "bad10000-5555-4000-8000-000000000044",
+      "body": {
+        "name": "食神生財 · 工作方式",
+        "text": "把專長轉成有人願意付費的產品，可試產品企劃、品牌經營或專業服務。",
+        "question": "哪次經驗能支持或推翻這個方向？",
+        "source": "Buddy 依格局取象延伸的職業假設",
+        "status": "假設",
+        "level": 5,
+        "domain": "none",
+        "target": "none",
+        "custom": "",
+        "rules": [
+          {
+            "mode": "all",
+            "type": "pattern",
+            "layer": 0,
+            "a": "食神生財",
+            "b": ""
+          }
+        ]
+      }
+    }
+  ],
+  "ten": [
+    {
+      "pid": "10a010a0-6600-4000-8000-000000000010",
+      "category": "單星兩面",
+      "body": {
+        "name": "比肩的長處與提醒",
+        "level": 6,
+        "text": "有主見，遇到挫折願意再試。凡事親力親為，可能忘了問同伴的意見。",
+        "source": "課堂講義〈十神互動〉、上傳教材《十神組合》卷四 頁330",
+        "question": "最近哪件事符合這個描述？有沒有相反的例子？",
+        "status": "假設",
+        "domain": "none",
+        "target": "none",
+        "custom": "",
+        "rules": [
+          {
+            "a": "比肩",
+            "type": "prominent",
+            "b": "",
+            "mode": "all",
+            "layer": 0
+          }
+        ]
+      }
+    },
+    {
+      "pid": "10a010a0-6600-4000-8000-000000000011",
+      "category": "單星兩面",
+      "body": {
+        "name": "劫財的長處與提醒",
+        "level": 6,
+        "text": "願意為夥伴出面，反應快。容易先答應再想分工，宜先談界線。",
+        "source": "課堂講義〈十神互動〉、上傳教材《十神組合》卷四 頁330",
+        "question": "最近哪件事符合這個描述？有沒有相反的例子？",
+        "status": "假設",
+        "domain": "none",
+        "target": "none",
+        "custom": "",
+        "rules": [
+          {
+            "a": "劫財",
+            "type": "prominent",
+            "b": "",
+            "mode": "all",
+            "layer": 0
+          }
+        ]
+      }
+    },
+    {
+      "pid": "10a010a0-6600-4000-8000-000000000012",
+      "category": "單星兩面",
+      "body": {
+        "name": "食神的長處與提醒",
+        "level": 6,
+        "text": "待人寬厚，擅長慢慢磨出好作品。顧及氣氛時，可能把不同意見留在心裡。",
+        "source": "課堂講義〈十神互動〉、上傳教材《十神組合》卷四 頁330",
+        "question": "最近哪件事符合這個描述？有沒有相反的例子？",
+        "status": "假設",
+        "domain": "none",
+        "target": "none",
+        "custom": "",
+        "rules": [
+          {
+            "a": "食神",
+            "type": "prominent",
+            "b": "",
+            "mode": "all",
+            "layer": 0
+          }
+        ]
+      }
+    },
+    {
+      "pid": "10a010a0-6600-4000-8000-000000000013",
+      "category": "單星兩面",
+      "body": {
+        "name": "傷官的長處與提醒",
+        "level": 6,
+        "text": "能迅速發現不合理處，敢於表達。若急著證明自己，對方可能只聽見批評。",
+        "source": "課堂講義〈十神互動〉、上傳教材《十神組合》卷四 頁330",
+        "question": "最近哪件事符合這個描述？有沒有相反的例子？",
+        "status": "假設",
+        "domain": "none",
+        "target": "none",
+        "custom": "",
+        "rules": [
+          {
+            "a": "傷官",
+            "type": "prominent",
+            "b": "",
+            "mode": "all",
+            "layer": 0
+          }
+        ]
+      }
+    },
+    {
+      "pid": "10a010a0-6600-4000-8000-000000000014",
+      "category": "單星兩面",
+      "body": {
+        "name": "偏財的長處與提醒",
+        "level": 6,
+        "text": "善於連結人脈、抓住新機會。興趣廣時，留意承諾是否超出資源。",
+        "source": "課堂講義〈十神互動〉、上傳教材《十神組合》卷四 頁330",
+        "question": "最近哪件事符合這個描述？有沒有相反的例子？",
+        "status": "假設",
+        "domain": "none",
+        "target": "none",
+        "custom": "",
+        "rules": [
+          {
+            "a": "偏財",
+            "type": "prominent",
+            "b": "",
+            "mode": "all",
+            "layer": 0
+          }
+        ]
+      }
+    },
+    {
+      "pid": "10a010a0-6600-4000-8000-000000000015",
+      "category": "單星兩面",
+      "body": {
+        "name": "正財的長處與提醒",
+        "level": 6,
+        "text": "重視踏實累積與交付。過度看重可預期的回報，有時會放棄小規模試驗。",
+        "source": "課堂講義〈十神互動〉、上傳教材《十神組合》卷四 頁330",
+        "question": "最近哪件事符合這個描述？有沒有相反的例子？",
+        "status": "假設",
+        "domain": "none",
+        "target": "none",
+        "custom": "",
+        "rules": [
+          {
+            "a": "正財",
+            "type": "prominent",
+            "b": "",
+            "mode": "all",
+            "layer": 0
+          }
+        ]
+      }
+    },
+    {
+      "pid": "10a010a0-6600-4000-8000-000000000016",
+      "category": "單星兩面",
+      "body": {
+        "name": "七殺的長處與提醒",
+        "level": 6,
+        "text": "遇到急事能果斷承擔。壓力一大，可能把自己的節奏強加給團隊。",
+        "source": "課堂講義〈十神互動〉、上傳教材《十神組合》卷四 頁330",
+        "question": "最近哪件事符合這個描述？有沒有相反的例子？",
+        "status": "假設",
+        "domain": "none",
+        "target": "none",
+        "custom": "",
+        "rules": [
+          {
+            "a": "七殺",
+            "type": "prominent",
+            "b": "",
+            "mode": "all",
+            "layer": 0
+          }
+        ]
+      }
+    },
+    {
+      "pid": "10a010a0-6600-4000-8000-000000000017",
+      "category": "單星兩面",
+      "body": {
+        "name": "正官的長處與提醒",
+        "level": 6,
+        "text": "重視公平、責任與秩序。太依循慣例時，容易錯過調整規則的時機。",
+        "source": "課堂講義〈十神互動〉、上傳教材《十神組合》卷四 頁330",
+        "question": "最近哪件事符合這個描述？有沒有相反的例子？",
+        "status": "假設",
+        "domain": "none",
+        "target": "none",
+        "custom": "",
+        "rules": [
+          {
+            "a": "正官",
+            "type": "prominent",
+            "b": "",
+            "mode": "all",
+            "layer": 0
+          }
+        ]
+      }
+    },
+    {
+      "pid": "10a010a0-6600-4000-8000-000000000018",
+      "category": "單星兩面",
+      "body": {
+        "name": "偏印的長處與提醒",
+        "level": 6,
+        "text": "能由小線索想到新解法。獨自推演太久，可能忽略別人需要的說明。",
+        "source": "課堂講義〈十神互動〉、上傳教材《十神組合》卷四 頁330",
+        "question": "最近哪件事符合這個描述？有沒有相反的例子？",
+        "status": "假設",
+        "domain": "none",
+        "target": "none",
+        "custom": "",
+        "rules": [
+          {
+            "a": "偏印",
+            "type": "prominent",
+            "b": "",
+            "mode": "all",
+            "layer": 0
+          }
+        ]
+      }
+    },
+    {
+      "pid": "10a010a0-6600-4000-8000-000000000019",
+      "category": "單星兩面",
+      "body": {
+        "name": "正印的長處與提醒",
+        "level": 6,
+        "text": "願意學習、照顧人，能耐心傳授經驗。若太在意周全，準備可能取代行動。",
+        "source": "課堂講義〈十神互動〉、上傳教材《十神組合》卷四 頁330",
+        "question": "最近哪件事符合這個描述？有沒有相反的例子？",
+        "status": "假設",
+        "domain": "none",
+        "target": "none",
+        "custom": "",
+        "rules": [
+          {
+            "a": "正印",
+            "type": "prominent",
+            "b": "",
+            "mode": "all",
+            "layer": 0
+          }
+        ]
+      }
+    },
+    {
+      "pid": "10a010a0-6600-4000-8000-000000000030",
+      "category": "同組相助",
+      "body": {
+        "name": "比肩與劫財",
+        "level": 6,
+        "text": "一方面以實作並肩合作，另一方面重視私下認同與人情。兩者能配合時，能獨立也願意分工。",
+        "source": "上傳教材《十神組合》卷四 頁331–335",
+        "question": "最近哪件事符合這個描述？有沒有相反的例子？",
+        "status": "假設",
+        "domain": "none",
+        "target": "none",
+        "custom": "",
+        "rules": [
+          {
+            "a": "比肩",
+            "type": "present",
+            "b": "",
+            "mode": "all",
+            "layer": 0
+          },
+          {
+            "a": "劫財",
+            "type": "present",
+            "b": "",
+            "mode": "all",
+            "layer": 0
+          }
+        ]
+      }
+    },
+    {
+      "pid": "10a010a0-6600-4000-8000-000000000031",
+      "category": "同組相助",
+      "body": {
+        "name": "食神與傷官",
+        "level": 6,
+        "text": "一方面在安靜練習中深化技藝，另一方面以快速試驗與公開表達學習。兩者能配合時，能細做也能說清楚。",
+        "source": "上傳教材《十神組合》卷四 頁331–335",
+        "question": "最近哪件事符合這個描述？有沒有相反的例子？",
+        "status": "假設",
+        "domain": "none",
+        "target": "none",
+        "custom": "",
+        "rules": [
+          {
+            "a": "食神",
+            "type": "present",
+            "b": "",
+            "mode": "all",
+            "layer": 0
+          },
+          {
+            "a": "傷官",
+            "type": "present",
+            "b": "",
+            "mode": "all",
+            "layer": 0
+          }
+        ]
+      }
+    },
+    {
+      "pid": "10a010a0-6600-4000-8000-000000000032",
+      "category": "同組相助",
+      "body": {
+        "name": "正財與偏財",
+        "level": 6,
+        "text": "一方面偏好穩定收入和細緻管理，另一方面願意跨團隊找機會。兩者能配合時，能兼顧累積與開拓。",
+        "source": "上傳教材《十神組合》卷四 頁331–335",
+        "question": "最近哪件事符合這個描述？有沒有相反的例子？",
+        "status": "假設",
+        "domain": "none",
+        "target": "none",
+        "custom": "",
+        "rules": [
+          {
+            "a": "正財",
+            "type": "present",
+            "b": "",
+            "mode": "all",
+            "layer": 0
+          },
+          {
+            "a": "偏財",
+            "type": "present",
+            "b": "",
+            "mode": "all",
+            "layer": 0
+          }
+        ]
+      }
+    },
+    {
+      "pid": "10a010a0-6600-4000-8000-000000000033",
+      "category": "同組相助",
+      "body": {
+        "name": "正官與七殺",
+        "level": 6,
+        "text": "一方面按制度安排長期目標，另一方面遇到急事快速定奪。兩者能配合時，能守原則也能應變。",
+        "source": "上傳教材《十神組合》卷四 頁331–335",
+        "question": "最近哪件事符合這個描述？有沒有相反的例子？",
+        "status": "假設",
+        "domain": "none",
+        "target": "none",
+        "custom": "",
+        "rules": [
+          {
+            "a": "正官",
+            "type": "present",
+            "b": "",
+            "mode": "all",
+            "layer": 0
+          },
+          {
+            "a": "七殺",
+            "type": "present",
+            "b": "",
+            "mode": "all",
+            "layer": 0
+          }
+        ]
+      }
+    },
+    {
+      "pid": "10a010a0-6600-4000-8000-000000000034",
+      "category": "同組相助",
+      "body": {
+        "name": "偏印與正印",
+        "level": 6,
+        "text": "一方面先自己消化再間接協助，另一方面透過教導和具體服務幫人。兩者能配合時，既能反思也願意分享。",
+        "source": "上傳教材《十神組合》卷四 頁331–335",
+        "question": "最近哪件事符合這個描述？有沒有相反的例子？",
+        "status": "假設",
+        "domain": "none",
+        "target": "none",
+        "custom": "",
+        "rules": [
+          {
+            "a": "偏印",
+            "type": "present",
+            "b": "",
+            "mode": "all",
+            "layer": 0
+          },
+          {
+            "a": "正印",
+            "type": "present",
+            "b": "",
+            "mode": "all",
+            "layer": 0
+          }
+        ]
+      }
+    },
+    {
+      "pid": "10a010a0-6600-4000-8000-000000000040",
+      "category": "生洩",
+      "body": {
+        "name": "比劫生食傷",
+        "level": 6,
+        "text": "把夥伴的支持變成可見的作品。先分清兩邊哪一方有力，再核對實際經驗。",
+        "source": "上傳教材《十神組合》卷四 頁335–337",
+        "question": "最近哪件事符合這個描述？有沒有相反的例子？",
+        "status": "假設",
+        "domain": "none",
+        "target": "none",
+        "custom": "",
+        "rules": [
+          {
+            "a": "比劫",
+            "type": "present",
+            "b": "",
+            "mode": "all",
+            "layer": 0
+          },
+          {
+            "a": "食傷",
+            "type": "present",
+            "b": "",
+            "mode": "all",
+            "layer": 0
+          }
+        ]
+      }
+    },
+    {
+      "pid": "10a010a0-6600-4000-8000-000000000100",
+      "category": "制化參照",
+      "body": {
+        "name": "比肩生傷官 · 洩力",
+        "level": 6,
+        "text": "把夥伴的支持變成可見的作品。先看前者是否有餘力，後者能否承接。",
+        "source": "上傳教材《十神組合》卷四 頁335–337，化解辦法",
+        "question": "最近哪件事符合這個描述？有沒有相反的例子？",
+        "status": "假設",
+        "domain": "none",
+        "target": "none",
+        "custom": "",
+        "rules": [
+          {
+            "a": "比肩",
+            "type": "present",
+            "b": "",
+            "mode": "all",
+            "layer": 0
+          },
+          {
+            "a": "傷官",
+            "type": "present",
+            "b": "",
+            "mode": "all",
+            "layer": 0
+          },
+          {
+            "a": "比肩",
+            "type": "force",
+            "b": "偏強",
+            "mode": "all",
+            "layer": 0
+          }
+        ]
+      }
+    },
+    {
+      "pid": "10a010a0-6600-4000-8000-000000000101",
+      "category": "制化參照",
+      "body": {
+        "name": "劫財生食神 · 洩力",
+        "level": 6,
+        "text": "把夥伴的支持變成可見的作品。先看前者是否有餘力，後者能否承接。",
+        "source": "上傳教材《十神組合》卷四 頁335–337，化解辦法",
+        "question": "最近哪件事符合這個描述？有沒有相反的例子？",
+        "status": "假設",
+        "domain": "none",
+        "target": "none",
+        "custom": "",
+        "rules": [
+          {
+            "a": "劫財",
+            "type": "present",
+            "b": "",
+            "mode": "all",
+            "layer": 0
+          },
+          {
+            "a": "食神",
+            "type": "present",
+            "b": "",
+            "mode": "all",
+            "layer": 0
+          },
+          {
+            "a": "劫財",
+            "type": "force",
+            "b": "偏強",
+            "mode": "all",
+            "layer": 0
+          }
+        ]
+      }
+    },
+    {
+      "pid": "10a010a0-6600-4000-8000-000000000041",
+      "category": "生洩",
+      "body": {
+        "name": "食傷生財星",
+        "level": 6,
+        "text": "把知識或技藝轉成有人需要的服務。先分清兩邊哪一方有力，再核對實際經驗。",
+        "source": "上傳教材《十神組合》卷四 頁335–337",
+        "question": "最近哪件事符合這個描述？有沒有相反的例子？",
+        "status": "假設",
+        "domain": "none",
+        "target": "none",
+        "custom": "",
+        "rules": [
+          {
+            "a": "食傷",
+            "type": "present",
+            "b": "",
+            "mode": "all",
+            "layer": 0
+          },
+          {
+            "a": "財星",
+            "type": "present",
+            "b": "",
+            "mode": "all",
+            "layer": 0
+          }
+        ]
+      }
+    },
+    {
+      "pid": "10a010a0-6600-4000-8000-000000000102",
+      "category": "制化參照",
+      "body": {
+        "name": "食神生正財 · 洩力",
+        "level": 6,
+        "text": "把知識或技藝轉成有人需要的服務。先看前者是否有餘力，後者能否承接。",
+        "source": "上傳教材《十神組合》卷四 頁335–337，化解辦法",
+        "question": "最近哪件事符合這個描述？有沒有相反的例子？",
+        "status": "假設",
+        "domain": "none",
+        "target": "none",
+        "custom": "",
+        "rules": [
+          {
+            "a": "食神",
+            "type": "present",
+            "b": "",
+            "mode": "all",
+            "layer": 0
+          },
+          {
+            "a": "正財",
+            "type": "present",
+            "b": "",
+            "mode": "all",
+            "layer": 0
+          },
+          {
+            "a": "食神",
+            "type": "force",
+            "b": "偏強",
+            "mode": "all",
+            "layer": 0
+          }
+        ]
+      }
+    },
+    {
+      "pid": "10a010a0-6600-4000-8000-000000000103",
+      "category": "制化參照",
+      "body": {
+        "name": "傷官生偏財 · 洩力",
+        "level": 6,
+        "text": "把知識或技藝轉成有人需要的服務。先看前者是否有餘力，後者能否承接。",
+        "source": "上傳教材《十神組合》卷四 頁335–337，化解辦法",
+        "question": "最近哪件事符合這個描述？有沒有相反的例子？",
+        "status": "假設",
+        "domain": "none",
+        "target": "none",
+        "custom": "",
+        "rules": [
+          {
+            "a": "傷官",
+            "type": "present",
+            "b": "",
+            "mode": "all",
+            "layer": 0
+          },
+          {
+            "a": "偏財",
+            "type": "present",
+            "b": "",
+            "mode": "all",
+            "layer": 0
+          },
+          {
+            "a": "傷官",
+            "type": "force",
+            "b": "偏強",
+            "mode": "all",
+            "layer": 0
+          }
+        ]
+      }
+    },
+    {
+      "pid": "10a010a0-6600-4000-8000-000000000042",
+      "category": "生洩",
+      "body": {
+        "name": "財星生官殺",
+        "level": 6,
+        "text": "把預算和資源用來承擔職責。先分清兩邊哪一方有力，再核對實際經驗。",
+        "source": "上傳教材《十神組合》卷四 頁335–337",
+        "question": "最近哪件事符合這個描述？有沒有相反的例子？",
+        "status": "假設",
+        "domain": "none",
+        "target": "none",
+        "custom": "",
+        "rules": [
+          {
+            "a": "財星",
+            "type": "present",
+            "b": "",
+            "mode": "all",
+            "layer": 0
+          },
+          {
+            "a": "官殺",
+            "type": "present",
+            "b": "",
+            "mode": "all",
+            "layer": 0
+          }
+        ]
+      }
+    },
+    {
+      "pid": "10a010a0-6600-4000-8000-000000000104",
+      "category": "制化參照",
+      "body": {
+        "name": "正財生七殺 · 洩力",
+        "level": 6,
+        "text": "把預算和資源用來承擔職責。先看前者是否有餘力，後者能否承接。",
+        "source": "上傳教材《十神組合》卷四 頁335–337，化解辦法",
+        "question": "最近哪件事符合這個描述？有沒有相反的例子？",
+        "status": "假設",
+        "domain": "none",
+        "target": "none",
+        "custom": "",
+        "rules": [
+          {
+            "a": "正財",
+            "type": "present",
+            "b": "",
+            "mode": "all",
+            "layer": 0
+          },
+          {
+            "a": "七殺",
+            "type": "present",
+            "b": "",
+            "mode": "all",
+            "layer": 0
+          },
+          {
+            "a": "正財",
+            "type": "force",
+            "b": "偏強",
+            "mode": "all",
+            "layer": 0
+          }
+        ]
+      }
+    },
+    {
+      "pid": "10a010a0-6600-4000-8000-000000000105",
+      "category": "制化參照",
+      "body": {
+        "name": "偏財生正官 · 洩力",
+        "level": 6,
+        "text": "把預算和資源用來承擔職責。先看前者是否有餘力，後者能否承接。",
+        "source": "上傳教材《十神組合》卷四 頁335–337，化解辦法",
+        "question": "最近哪件事符合這個描述？有沒有相反的例子？",
+        "status": "假設",
+        "domain": "none",
+        "target": "none",
+        "custom": "",
+        "rules": [
+          {
+            "a": "偏財",
+            "type": "present",
+            "b": "",
+            "mode": "all",
+            "layer": 0
+          },
+          {
+            "a": "正官",
+            "type": "present",
+            "b": "",
+            "mode": "all",
+            "layer": 0
+          },
+          {
+            "a": "偏財",
+            "type": "force",
+            "b": "偏強",
+            "mode": "all",
+            "layer": 0
+          }
+        ]
+      }
+    },
+    {
+      "pid": "10a010a0-6600-4000-8000-000000000043",
+      "category": "生洩",
+      "body": {
+        "name": "官殺生印星",
+        "level": 6,
+        "text": "把工作壓力轉成可傳承的做法與信任。先分清兩邊哪一方有力，再核對實際經驗。",
+        "source": "上傳教材《十神組合》卷四 頁335–337",
+        "question": "最近哪件事符合這個描述？有沒有相反的例子？",
+        "status": "假設",
+        "domain": "none",
+        "target": "none",
+        "custom": "",
+        "rules": [
+          {
+            "a": "官殺",
+            "type": "present",
+            "b": "",
+            "mode": "all",
+            "layer": 0
+          },
+          {
+            "a": "印星",
+            "type": "present",
+            "b": "",
+            "mode": "all",
+            "layer": 0
+          }
+        ]
+      }
+    },
+    {
+      "pid": "10a010a0-6600-4000-8000-000000000106",
+      "category": "制化參照",
+      "body": {
+        "name": "正官生偏印 · 洩力",
+        "level": 6,
+        "text": "把工作壓力轉成可傳承的做法與信任。先看前者是否有餘力，後者能否承接。",
+        "source": "上傳教材《十神組合》卷四 頁335–337，化解辦法",
+        "question": "最近哪件事符合這個描述？有沒有相反的例子？",
+        "status": "假設",
+        "domain": "none",
+        "target": "none",
+        "custom": "",
+        "rules": [
+          {
+            "a": "正官",
+            "type": "present",
+            "b": "",
+            "mode": "all",
+            "layer": 0
+          },
+          {
+            "a": "偏印",
+            "type": "present",
+            "b": "",
+            "mode": "all",
+            "layer": 0
+          },
+          {
+            "a": "正官",
+            "type": "force",
+            "b": "偏強",
+            "mode": "all",
+            "layer": 0
+          }
+        ]
+      }
+    },
+    {
+      "pid": "10a010a0-6600-4000-8000-000000000107",
+      "category": "制化參照",
+      "body": {
+        "name": "七殺生正印 · 洩力",
+        "level": 6,
+        "text": "把工作壓力轉成可傳承的做法與信任。先看前者是否有餘力，後者能否承接。",
+        "source": "上傳教材《十神組合》卷四 頁335–337，化解辦法",
+        "question": "最近哪件事符合這個描述？有沒有相反的例子？",
+        "status": "假設",
+        "domain": "none",
+        "target": "none",
+        "custom": "",
+        "rules": [
+          {
+            "a": "七殺",
+            "type": "present",
+            "b": "",
+            "mode": "all",
+            "layer": 0
+          },
+          {
+            "a": "正印",
+            "type": "present",
+            "b": "",
+            "mode": "all",
+            "layer": 0
+          },
+          {
+            "a": "七殺",
+            "type": "force",
+            "b": "偏強",
+            "mode": "all",
+            "layer": 0
+          }
+        ]
+      }
+    },
+    {
+      "pid": "10a010a0-6600-4000-8000-000000000044",
+      "category": "生洩",
+      "body": {
+        "name": "印星生比劫",
+        "level": 6,
+        "text": "把學到的方法用來獨立做事、協助同伴。先分清兩邊哪一方有力，再核對實際經驗。",
+        "source": "上傳教材《十神組合》卷四 頁335–337",
+        "question": "最近哪件事符合這個描述？有沒有相反的例子？",
+        "status": "假設",
+        "domain": "none",
+        "target": "none",
+        "custom": "",
+        "rules": [
+          {
+            "a": "印星",
+            "type": "present",
+            "b": "",
+            "mode": "all",
+            "layer": 0
+          },
+          {
+            "a": "比劫",
+            "type": "present",
+            "b": "",
+            "mode": "all",
+            "layer": 0
+          }
+        ]
+      }
+    },
+    {
+      "pid": "10a010a0-6600-4000-8000-000000000108",
+      "category": "制化參照",
+      "body": {
+        "name": "正印生比肩 · 洩力",
+        "level": 6,
+        "text": "把學到的方法用來獨立做事、協助同伴。先看前者是否有餘力，後者能否承接。",
+        "source": "上傳教材《十神組合》卷四 頁335–337，化解辦法",
+        "question": "最近哪件事符合這個描述？有沒有相反的例子？",
+        "status": "假設",
+        "domain": "none",
+        "target": "none",
+        "custom": "",
+        "rules": [
+          {
+            "a": "正印",
+            "type": "present",
+            "b": "",
+            "mode": "all",
+            "layer": 0
+          },
+          {
+            "a": "比肩",
+            "type": "present",
+            "b": "",
+            "mode": "all",
+            "layer": 0
+          },
+          {
+            "a": "正印",
+            "type": "force",
+            "b": "偏強",
+            "mode": "all",
+            "layer": 0
+          }
+        ]
+      }
+    },
+    {
+      "pid": "10a010a0-6600-4000-8000-000000000109",
+      "category": "制化參照",
+      "body": {
+        "name": "偏印生劫財 · 洩力",
+        "level": 6,
+        "text": "把學到的方法用來獨立做事、協助同伴。先看前者是否有餘力，後者能否承接。",
+        "source": "上傳教材《十神組合》卷四 頁335–337，化解辦法",
+        "question": "最近哪件事符合這個描述？有沒有相反的例子？",
+        "status": "假設",
+        "domain": "none",
+        "target": "none",
+        "custom": "",
+        "rules": [
+          {
+            "a": "偏印",
+            "type": "present",
+            "b": "",
+            "mode": "all",
+            "layer": 0
+          },
+          {
+            "a": "劫財",
+            "type": "present",
+            "b": "",
+            "mode": "all",
+            "layer": 0
+          },
+          {
+            "a": "偏印",
+            "type": "force",
+            "b": "偏強",
+            "mode": "all",
+            "layer": 0
+          }
+        ]
+      }
+    },
+    {
+      "pid": "10a010a0-6600-4000-8000-000000000045",
+      "category": "剋耗",
+      "body": {
+        "name": "比劫剋財星",
+        "level": 6,
+        "text": "在合作中談清資源分配與使用權。先分清兩邊哪一方有力，再核對實際經驗。",
+        "source": "上傳教材《十神組合》卷四 頁338–340",
+        "question": "最近哪件事符合這個描述？有沒有相反的例子？",
+        "status": "假設",
+        "domain": "none",
+        "target": "none",
+        "custom": "",
+        "rules": [
+          {
+            "a": "比劫",
+            "type": "present",
+            "b": "",
+            "mode": "all",
+            "layer": 0
+          },
+          {
+            "a": "財星",
+            "type": "present",
+            "b": "",
+            "mode": "all",
+            "layer": 0
+          }
+        ]
+      }
+    },
+    {
+      "pid": "10a010a0-6600-4000-8000-000000000110",
+      "category": "制化參照",
+      "body": {
+        "name": "劫財剋正財 · 制衡",
+        "level": 6,
+        "text": "在合作中談清資源分配與使用權。先看後者是否過強，前者是否有力制衡。",
+        "source": "上傳教材《十神組合》卷四 頁338–340，化解辦法",
+        "question": "最近哪件事符合這個描述？有沒有相反的例子？",
+        "status": "假設",
+        "domain": "none",
+        "target": "none",
+        "custom": "",
+        "rules": [
+          {
+            "a": "劫財",
+            "type": "present",
+            "b": "",
+            "mode": "all",
+            "layer": 0
+          },
+          {
+            "a": "正財",
+            "type": "present",
+            "b": "",
+            "mode": "all",
+            "layer": 0
+          },
+          {
+            "a": "正財",
+            "type": "force",
+            "b": "偏強",
+            "mode": "all",
+            "layer": 0
+          }
+        ]
+      }
+    },
+    {
+      "pid": "10a010a0-6600-4000-8000-000000000111",
+      "category": "制化參照",
+      "body": {
+        "name": "比肩剋偏財 · 制衡",
+        "level": 6,
+        "text": "在合作中談清資源分配與使用權。先看後者是否過強，前者是否有力制衡。",
+        "source": "上傳教材《十神組合》卷四 頁338–340，化解辦法",
+        "question": "最近哪件事符合這個描述？有沒有相反的例子？",
+        "status": "假設",
+        "domain": "none",
+        "target": "none",
+        "custom": "",
+        "rules": [
+          {
+            "a": "比肩",
+            "type": "present",
+            "b": "",
+            "mode": "all",
+            "layer": 0
+          },
+          {
+            "a": "偏財",
+            "type": "present",
+            "b": "",
+            "mode": "all",
+            "layer": 0
+          },
+          {
+            "a": "偏財",
+            "type": "force",
+            "b": "偏強",
+            "mode": "all",
+            "layer": 0
+          }
+        ]
+      }
+    },
+    {
+      "pid": "10a010a0-6600-4000-8000-000000000046",
+      "category": "剋耗",
+      "body": {
+        "name": "食傷剋官殺",
+        "level": 6,
+        "text": "用專業和提問檢驗規則。先分清兩邊哪一方有力，再核對實際經驗。",
+        "source": "上傳教材《十神組合》卷四 頁338–340",
+        "question": "最近哪件事符合這個描述？有沒有相反的例子？",
+        "status": "假設",
+        "domain": "none",
+        "target": "none",
+        "custom": "",
+        "rules": [
+          {
+            "a": "食傷",
+            "type": "present",
+            "b": "",
+            "mode": "all",
+            "layer": 0
+          },
+          {
+            "a": "官殺",
+            "type": "present",
+            "b": "",
+            "mode": "all",
+            "layer": 0
+          }
+        ]
+      }
+    },
+    {
+      "pid": "10a010a0-6600-4000-8000-000000000112",
+      "category": "制化參照",
+      "body": {
+        "name": "傷官剋正官 · 制衡",
+        "level": 6,
+        "text": "用專業和提問檢驗規則。先看後者是否過強，前者是否有力制衡。",
+        "source": "上傳教材《十神組合》卷四 頁338–340，化解辦法",
+        "question": "最近哪件事符合這個描述？有沒有相反的例子？",
+        "status": "假設",
+        "domain": "none",
+        "target": "none",
+        "custom": "",
+        "rules": [
+          {
+            "a": "傷官",
+            "type": "present",
+            "b": "",
+            "mode": "all",
+            "layer": 0
+          },
+          {
+            "a": "正官",
+            "type": "present",
+            "b": "",
+            "mode": "all",
+            "layer": 0
+          },
+          {
+            "a": "正官",
+            "type": "force",
+            "b": "偏強",
+            "mode": "all",
+            "layer": 0
+          }
+        ]
+      }
+    },
+    {
+      "pid": "10a010a0-6600-4000-8000-000000000113",
+      "category": "制化參照",
+      "body": {
+        "name": "食神剋七殺 · 制衡",
+        "level": 6,
+        "text": "用專業和提問檢驗規則。先看後者是否過強，前者是否有力制衡。",
+        "source": "上傳教材《十神組合》卷四 頁338–340，化解辦法",
+        "question": "最近哪件事符合這個描述？有沒有相反的例子？",
+        "status": "假設",
+        "domain": "none",
+        "target": "none",
+        "custom": "",
+        "rules": [
+          {
+            "a": "食神",
+            "type": "present",
+            "b": "",
+            "mode": "all",
+            "layer": 0
+          },
+          {
+            "a": "七殺",
+            "type": "present",
+            "b": "",
+            "mode": "all",
+            "layer": 0
+          },
+          {
+            "a": "七殺",
+            "type": "force",
+            "b": "偏強",
+            "mode": "all",
+            "layer": 0
+          }
+        ]
+      }
+    },
+    {
+      "pid": "10a010a0-6600-4000-8000-000000000047",
+      "category": "剋耗",
+      "body": {
+        "name": "財星剋印星",
+        "level": 6,
+        "text": "用實際成本檢驗理想和承諾。先分清兩邊哪一方有力，再核對實際經驗。",
+        "source": "上傳教材《十神組合》卷四 頁338–340",
+        "question": "最近哪件事符合這個描述？有沒有相反的例子？",
+        "status": "假設",
+        "domain": "none",
+        "target": "none",
+        "custom": "",
+        "rules": [
+          {
+            "a": "財星",
+            "type": "present",
+            "b": "",
+            "mode": "all",
+            "layer": 0
+          },
+          {
+            "a": "印星",
+            "type": "present",
+            "b": "",
+            "mode": "all",
+            "layer": 0
+          }
+        ]
+      }
+    },
+    {
+      "pid": "10a010a0-6600-4000-8000-000000000114",
+      "category": "制化參照",
+      "body": {
+        "name": "正財剋正印 · 制衡",
+        "level": 6,
+        "text": "用實際成本檢驗理想和承諾。先看後者是否過強，前者是否有力制衡。",
+        "source": "上傳教材《十神組合》卷四 頁338–340，化解辦法",
+        "question": "最近哪件事符合這個描述？有沒有相反的例子？",
+        "status": "假設",
+        "domain": "none",
+        "target": "none",
+        "custom": "",
+        "rules": [
+          {
+            "a": "正財",
+            "type": "present",
+            "b": "",
+            "mode": "all",
+            "layer": 0
+          },
+          {
+            "a": "正印",
+            "type": "present",
+            "b": "",
+            "mode": "all",
+            "layer": 0
+          },
+          {
+            "a": "正印",
+            "type": "force",
+            "b": "偏強",
+            "mode": "all",
+            "layer": 0
+          }
+        ]
+      }
+    },
+    {
+      "pid": "10a010a0-6600-4000-8000-000000000115",
+      "category": "制化參照",
+      "body": {
+        "name": "偏財剋偏印 · 制衡",
+        "level": 6,
+        "text": "用實際成本檢驗理想和承諾。先看後者是否過強，前者是否有力制衡。",
+        "source": "上傳教材《十神組合》卷四 頁338–340，化解辦法",
+        "question": "最近哪件事符合這個描述？有沒有相反的例子？",
+        "status": "假設",
+        "domain": "none",
+        "target": "none",
+        "custom": "",
+        "rules": [
+          {
+            "a": "偏財",
+            "type": "present",
+            "b": "",
+            "mode": "all",
+            "layer": 0
+          },
+          {
+            "a": "偏印",
+            "type": "present",
+            "b": "",
+            "mode": "all",
+            "layer": 0
+          },
+          {
+            "a": "偏印",
+            "type": "force",
+            "b": "偏強",
+            "mode": "all",
+            "layer": 0
+          }
+        ]
+      }
+    },
+    {
+      "pid": "10a010a0-6600-4000-8000-000000000048",
+      "category": "剋耗",
+      "body": {
+        "name": "官殺剋比劫",
+        "level": 6,
+        "text": "讓責任和制度約束個人競爭。先分清兩邊哪一方有力，再核對實際經驗。",
+        "source": "上傳教材《十神組合》卷四 頁338–340",
+        "question": "最近哪件事符合這個描述？有沒有相反的例子？",
+        "status": "假設",
+        "domain": "none",
+        "target": "none",
+        "custom": "",
+        "rules": [
+          {
+            "a": "官殺",
+            "type": "present",
+            "b": "",
+            "mode": "all",
+            "layer": 0
+          },
+          {
+            "a": "比劫",
+            "type": "present",
+            "b": "",
+            "mode": "all",
+            "layer": 0
+          }
+        ]
+      }
+    },
+    {
+      "pid": "10a010a0-6600-4000-8000-000000000116",
+      "category": "制化參照",
+      "body": {
+        "name": "七殺剋比肩 · 制衡",
+        "level": 6,
+        "text": "讓責任和制度約束個人競爭。先看後者是否過強，前者是否有力制衡。",
+        "source": "上傳教材《十神組合》卷四 頁338–340，化解辦法",
+        "question": "最近哪件事符合這個描述？有沒有相反的例子？",
+        "status": "假設",
+        "domain": "none",
+        "target": "none",
+        "custom": "",
+        "rules": [
+          {
+            "a": "七殺",
+            "type": "present",
+            "b": "",
+            "mode": "all",
+            "layer": 0
+          },
+          {
+            "a": "比肩",
+            "type": "present",
+            "b": "",
+            "mode": "all",
+            "layer": 0
+          },
+          {
+            "a": "比肩",
+            "type": "force",
+            "b": "偏強",
+            "mode": "all",
+            "layer": 0
+          }
+        ]
+      }
+    },
+    {
+      "pid": "10a010a0-6600-4000-8000-000000000117",
+      "category": "制化參照",
+      "body": {
+        "name": "正官剋劫財 · 制衡",
+        "level": 6,
+        "text": "讓責任和制度約束個人競爭。先看後者是否過強，前者是否有力制衡。",
+        "source": "上傳教材《十神組合》卷四 頁338–340，化解辦法",
+        "question": "最近哪件事符合這個描述？有沒有相反的例子？",
+        "status": "假設",
+        "domain": "none",
+        "target": "none",
+        "custom": "",
+        "rules": [
+          {
+            "a": "正官",
+            "type": "present",
+            "b": "",
+            "mode": "all",
+            "layer": 0
+          },
+          {
+            "a": "劫財",
+            "type": "present",
+            "b": "",
+            "mode": "all",
+            "layer": 0
+          },
+          {
+            "a": "劫財",
+            "type": "force",
+            "b": "偏強",
+            "mode": "all",
+            "layer": 0
+          }
+        ]
+      }
+    },
+    {
+      "pid": "10a010a0-6600-4000-8000-000000000049",
+      "category": "剋耗",
+      "body": {
+        "name": "印星剋食傷",
+        "level": 6,
+        "text": "用知識與查證修整表達。先分清兩邊哪一方有力，再核對實際經驗。",
+        "source": "上傳教材《十神組合》卷四 頁338–340",
+        "question": "最近哪件事符合這個描述？有沒有相反的例子？",
+        "status": "假設",
+        "domain": "none",
+        "target": "none",
+        "custom": "",
+        "rules": [
+          {
+            "a": "印星",
+            "type": "present",
+            "b": "",
+            "mode": "all",
+            "layer": 0
+          },
+          {
+            "a": "食傷",
+            "type": "present",
+            "b": "",
+            "mode": "all",
+            "layer": 0
+          }
+        ]
+      }
+    },
+    {
+      "pid": "10a010a0-6600-4000-8000-000000000118",
+      "category": "制化參照",
+      "body": {
+        "name": "偏印剋食神 · 制衡",
+        "level": 6,
+        "text": "用知識與查證修整表達。先看後者是否過強，前者是否有力制衡。",
+        "source": "上傳教材《十神組合》卷四 頁338–340，化解辦法",
+        "question": "最近哪件事符合這個描述？有沒有相反的例子？",
+        "status": "假設",
+        "domain": "none",
+        "target": "none",
+        "custom": "",
+        "rules": [
+          {
+            "a": "偏印",
+            "type": "present",
+            "b": "",
+            "mode": "all",
+            "layer": 0
+          },
+          {
+            "a": "食神",
+            "type": "present",
+            "b": "",
+            "mode": "all",
+            "layer": 0
+          },
+          {
+            "a": "食神",
+            "type": "force",
+            "b": "偏強",
+            "mode": "all",
+            "layer": 0
+          }
+        ]
+      }
+    },
+    {
+      "pid": "10a010a0-6600-4000-8000-000000000119",
+      "category": "制化參照",
+      "body": {
+        "name": "正印剋傷官 · 制衡",
+        "level": 6,
+        "text": "用知識與查證修整表達。先看後者是否過強，前者是否有力制衡。",
+        "source": "上傳教材《十神組合》卷四 頁338–340，化解辦法",
+        "question": "最近哪件事符合這個描述？有沒有相反的例子？",
+        "status": "假設",
+        "domain": "none",
+        "target": "none",
+        "custom": "",
+        "rules": [
+          {
+            "a": "正印",
+            "type": "present",
+            "b": "",
+            "mode": "all",
+            "layer": 0
+          },
+          {
+            "a": "傷官",
+            "type": "present",
+            "b": "",
+            "mode": "all",
+            "layer": 0
+          },
+          {
+            "a": "傷官",
+            "type": "force",
+            "b": "偏強",
+            "mode": "all",
+            "layer": 0
+          }
+        ]
+      }
+    },
+    {
+      "pid": "10a010a0-6600-4000-8000-000000000060",
+      "category": "複合性格",
+      "body": {
+        "name": "傷官＋正財 · 表達與成果",
+        "level": 6,
+        "text": "想把看得見的成果和報酬連在一起，先談妥評量方式。",
+        "source": "上傳教材《十神組合》卷四 頁330",
+        "question": "最近哪件事符合這個描述？有沒有相反的例子？",
+        "status": "假設",
+        "domain": "none",
+        "target": "none",
+        "custom": "",
+        "rules": [
+          {
+            "a": "傷官",
+            "type": "present",
+            "b": "",
+            "mode": "all",
+            "layer": 0
+          },
+          {
+            "a": "正財",
+            "type": "present",
+            "b": "",
+            "mode": "all",
+            "layer": 0
+          }
+        ]
+      }
+    },
+    {
+      "pid": "10a010a0-6600-4000-8000-000000000061",
+      "category": "複合性格",
+      "body": {
+        "name": "正印＋食神 · 教學與照護",
+        "level": 6,
+        "text": "你可能享受把所學慢慢教會別人，可用教學、陪伴或志工經驗來對照。",
+        "source": "上傳教材《十神組合》卷四 頁330",
+        "question": "最近哪件事符合這個描述？有沒有相反的例子？",
+        "status": "假設",
+        "domain": "none",
+        "target": "none",
+        "custom": "",
+        "rules": [
+          {
+            "a": "正印",
+            "type": "present",
+            "b": "",
+            "mode": "all",
+            "layer": 0
+          },
+          {
+            "a": "食神",
+            "type": "present",
+            "b": "",
+            "mode": "all",
+            "layer": 0
+          }
+        ]
+      }
+    },
+    {
+      "pid": "10a010a0-6600-4000-8000-000000000062",
+      "category": "複合性格",
+      "body": {
+        "name": "傷官＋劫財 · 直言與義氣",
+        "level": 6,
+        "text": "替朋友出頭前，先問對方想要協助，還是只想被聽見。",
+        "source": "上傳教材《十神組合》卷四 頁330",
+        "question": "最近哪件事符合這個描述？有沒有相反的例子？",
+        "status": "假設",
+        "domain": "none",
+        "target": "none",
+        "custom": "",
+        "rules": [
+          {
+            "a": "傷官",
+            "type": "present",
+            "b": "",
+            "mode": "all",
+            "layer": 0
+          },
+          {
+            "a": "劫財",
+            "type": "present",
+            "b": "",
+            "mode": "all",
+            "layer": 0
+          }
+        ]
+      }
+    },
+    {
+      "pid": "10a010a0-6600-4000-8000-000000000063",
+      "category": "複合性格",
+      "body": {
+        "name": "七殺＋傷官 · 判斷與辯說",
+        "level": 6,
+        "text": "壓力下反應快，也能說出立場。可從簡報、談判或辯論經驗觀察。",
+        "source": "上傳教材《十神組合》卷四 頁330",
+        "question": "最近哪件事符合這個描述？有沒有相反的例子？",
+        "status": "假設",
+        "domain": "none",
+        "target": "none",
+        "custom": "",
+        "rules": [
+          {
+            "a": "七殺",
+            "type": "present",
+            "b": "",
+            "mode": "all",
+            "layer": 0
+          },
+          {
+            "a": "傷官",
+            "type": "present",
+            "b": "",
+            "mode": "all",
+            "layer": 0
+          }
+        ]
+      }
+    },
+    {
+      "pid": "10a010a0-6600-4000-8000-000000000064",
+      "category": "複合性格",
+      "body": {
+        "name": "正官＋正印 · 規範與服務",
+        "level": 6,
+        "text": "習慣先了解規則，再協助別人把事情辦妥。",
+        "source": "上傳教材《十神組合》卷四 頁330",
+        "question": "最近哪件事符合這個描述？有沒有相反的例子？",
+        "status": "假設",
+        "domain": "none",
+        "target": "none",
+        "custom": "",
+        "rules": [
+          {
+            "a": "正官",
+            "type": "present",
+            "b": "",
+            "mode": "all",
+            "layer": 0
+          },
+          {
+            "a": "正印",
+            "type": "present",
+            "b": "",
+            "mode": "all",
+            "layer": 0
+          }
+        ]
+      }
+    },
+    {
+      "pid": "10a010a0-6600-4000-8000-000000000065",
+      "category": "複合性格",
+      "body": {
+        "name": "食神＋正官＋正印 · 溫和而守信",
+        "level": 6,
+        "text": "既在意對方感受，也想守住承諾。看看自己如何兼顧照顧和原則。",
+        "source": "上傳教材《十神組合》卷四 頁330",
+        "question": "最近哪件事符合這個描述？有沒有相反的例子？",
+        "status": "假設",
+        "domain": "none",
+        "target": "none",
+        "custom": "",
+        "rules": [
+          {
+            "a": "食神",
+            "type": "present",
+            "b": "",
+            "mode": "all",
+            "layer": 0
+          },
+          {
+            "a": "正官",
+            "type": "present",
+            "b": "",
+            "mode": "all",
+            "layer": 0
+          },
+          {
+            "a": "正印",
+            "type": "present",
+            "b": "",
+            "mode": "all",
+            "layer": 0
+          }
+        ]
+      }
+    },
+    {
+      "pid": "10a010a0-6600-4000-8000-000000000066",
+      "category": "複合性格",
+      "body": {
+        "name": "傷官＋七殺＋劫財 · 衝突中的反應",
+        "level": 6,
+        "text": "在競爭或趕時間時，先分清事實與情緒，再決定是否立即回應。",
+        "source": "上傳教材《十神組合》卷四 頁330",
+        "question": "最近哪件事符合這個描述？有沒有相反的例子？",
+        "status": "假設",
+        "domain": "none",
+        "target": "none",
+        "custom": "",
+        "rules": [
+          {
+            "a": "傷官",
+            "type": "present",
+            "b": "",
+            "mode": "all",
+            "layer": 0
+          },
+          {
+            "a": "七殺",
+            "type": "present",
+            "b": "",
+            "mode": "all",
+            "layer": 0
+          },
+          {
+            "a": "劫財",
+            "type": "present",
+            "b": "",
+            "mode": "all",
+            "layer": 0
+          }
+        ]
+      }
+    },
+    {
+      "pid": "10a010a0-6600-4000-8000-000000000070",
+      "category": "課堂案例",
+      "body": {
+        "name": "比肩生食神",
+        "level": 6,
+        "text": "像工藝師親手做戒指，先看投入的心力如何變成具體的作品。",
+        "source": "課堂講義〈十神互動〉、〈十神與六親〉",
+        "question": "最近哪件事符合這個描述？有沒有相反的例子？",
+        "status": "假設",
+        "domain": "none",
+        "target": "none",
+        "custom": "",
+        "rules": [
+          {
+            "a": "比肩",
+            "type": "present",
+            "b": "",
+            "mode": "all",
+            "layer": 0
+          },
+          {
+            "a": "食神",
+            "type": "present",
+            "b": "",
+            "mode": "all",
+            "layer": 0
+          }
+        ]
+      }
+    },
+    {
+      "pid": "10a010a0-6600-4000-8000-000000000071",
+      "category": "課堂案例",
+      "body": {
+        "name": "兩比肩生食神",
+        "level": 6,
+        "text": "幾份支持集中到同一個產出。回想誰出手幫忙，最後完成了什麼？",
+        "source": "課堂講義〈十神互動〉、〈十神與六親〉",
+        "question": "最近哪件事符合這個描述？有沒有相反的例子？",
+        "status": "假設",
+        "domain": "none",
+        "target": "none",
+        "custom": "",
+        "rules": [
+          {
+            "a": "比肩",
+            "type": "instances",
+            "b": "恰好2處",
+            "mode": "all",
+            "layer": 0
+          },
+          {
+            "a": "食神",
+            "type": "instances",
+            "b": "恰好1處",
+            "mode": "all",
+            "layer": 0
+          }
+        ]
+      }
+    },
+    {
+      "pid": "10a010a0-6600-4000-8000-000000000072",
+      "category": "課堂案例",
+      "body": {
+        "name": "兩食神生偏財",
+        "level": 6,
+        "text": "多種作品可能帶出同一個市場機會。要再看收入能否留下、由誰支配。",
+        "source": "課堂講義〈十神互動〉、〈十神與六親〉",
+        "question": "最近哪件事符合這個描述？有沒有相反的例子？",
+        "status": "假設",
+        "domain": "none",
+        "target": "none",
+        "custom": "",
+        "rules": [
+          {
+            "a": "食神",
+            "type": "instances",
+            "b": "恰好2處",
+            "mode": "all",
+            "layer": 0
+          },
+          {
+            "a": "偏財",
+            "type": "instances",
+            "b": "恰好1處",
+            "mode": "all",
+            "layer": 0
+          }
+        ]
+      }
+    },
+    {
+      "pid": "10a010a0-6600-4000-8000-000000000073",
+      "category": "課堂案例",
+      "body": {
+        "name": "食神制殺",
+        "level": 6,
+        "text": "面對壓力，能否靠技術或流程解決？像一份食物要餵幾隻老虎，還要看支援夠不夠。",
+        "source": "課堂講義〈十神互動〉、〈十神與六親〉",
+        "question": "最近哪件事符合這個描述？有沒有相反的例子？",
+        "status": "假設",
+        "domain": "none",
+        "target": "none",
+        "custom": "",
+        "rules": [
+          {
+            "a": "食神",
+            "type": "present",
+            "b": "",
+            "mode": "all",
+            "layer": 0
+          },
+          {
+            "a": "七殺",
+            "type": "present",
+            "b": "",
+            "mode": "all",
+            "layer": 0
+          }
+        ]
+      }
+    },
+    {
+      "pid": "10a010a0-6600-4000-8000-000000000074",
+      "category": "課堂案例",
+      "body": {
+        "name": "偏印化殺",
+        "level": 6,
+        "text": "先把壓力轉為理解、方法或資源，再看能否回頭支持自己。",
+        "source": "課堂講義〈十神互動〉、〈十神與六親〉",
+        "question": "最近哪件事符合這個描述？有沒有相反的例子？",
+        "status": "假設",
+        "domain": "none",
+        "target": "none",
+        "custom": "",
+        "rules": [
+          {
+            "a": "七殺",
+            "type": "present",
+            "b": "",
+            "mode": "all",
+            "layer": 0
+          },
+          {
+            "a": "偏印",
+            "type": "present",
+            "b": "",
+            "mode": "all",
+            "layer": 0
+          }
+        ]
+      }
+    },
+    {
+      "pid": "10a010a0-6600-4000-8000-000000000075",
+      "category": "課堂案例",
+      "body": {
+        "name": "傷官配印",
+        "level": 6,
+        "text": "對規則有意見時，你能否提出資料和替代做法，讓別人聽得進去？",
+        "source": "課堂講義〈十神互動〉、〈十神與六親〉",
+        "question": "最近哪件事符合這個描述？有沒有相反的例子？",
+        "status": "假設",
+        "domain": "none",
+        "target": "none",
+        "custom": "",
+        "rules": [
+          {
+            "a": "傷官",
+            "type": "present",
+            "b": "",
+            "mode": "all",
+            "layer": 0
+          },
+          {
+            "a": "正印",
+            "type": "present",
+            "b": "",
+            "mode": "all",
+            "layer": 0
+          }
+        ]
+      }
+    },
+    {
+      "pid": "10a010a0-6600-4000-8000-000000000076",
+      "category": "課堂案例",
+      "body": {
+        "name": "財壞印的條件",
+        "level": 6,
+        "text": "先問原有授權、信譽或學習時間，是否因短期利益被犧牲。只見兩者不能說已受損。",
+        "source": "課堂講義〈十神互動〉、〈十神與六親〉",
+        "question": "最近哪件事符合這個描述？有沒有相反的例子？",
+        "status": "假設",
+        "domain": "none",
+        "target": "none",
+        "custom": "",
+        "rules": [
+          {
+            "a": "財星",
+            "type": "present",
+            "b": "",
+            "mode": "all",
+            "layer": 0
+          },
+          {
+            "a": "印星",
+            "type": "present",
+            "b": "",
+            "mode": "all",
+            "layer": 0
+          }
+        ]
+      }
+    },
+    {
+      "pid": "10a010a0-6600-4000-8000-000000000077",
+      "category": "課堂案例",
+      "body": {
+        "name": "偏財制梟",
+        "level": 6,
+        "text": "少人理解的作品遇到看得懂它的人，才有機會落實價值。先看這份資源在幫忙還是干擾。",
+        "source": "課堂講義〈十神互動〉、〈十神與六親〉",
+        "question": "最近哪件事符合這個描述？有沒有相反的例子？",
+        "status": "假設",
+        "domain": "none",
+        "target": "none",
+        "custom": "",
+        "rules": [
+          {
+            "a": "偏財",
+            "type": "present",
+            "b": "",
+            "mode": "all",
+            "layer": 0
+          },
+          {
+            "a": "偏印",
+            "type": "present",
+            "b": "",
+            "mode": "all",
+            "layer": 0
+          }
+        ]
+      }
+    },
+    {
+      "pid": "10a010a0-6600-4000-8000-000000000078",
+      "category": "課堂案例",
+      "body": {
+        "name": "梟神奪食的條件",
+        "level": 6,
+        "text": "先確認原本是否仰賴創作或服務，再查研究、準備是否真的排擠了產出。",
+        "source": "課堂講義〈十神互動〉、〈十神與六親〉",
+        "question": "最近哪件事符合這個描述？有沒有相反的例子？",
+        "status": "假設",
+        "domain": "none",
+        "target": "none",
+        "custom": "",
+        "rules": [
+          {
+            "a": "偏印",
+            "type": "present",
+            "b": "",
+            "mode": "all",
+            "layer": 0
+          },
+          {
+            "a": "食神",
+            "type": "present",
+            "b": "",
+            "mode": "all",
+            "layer": 0
+          }
+        ]
+      }
+    },
+    {
+      "pid": "10a010a0-6600-4000-8000-000000000079",
+      "category": "課堂案例",
+      "body": {
+        "name": "傷官見官另看財",
+        "level": 6,
+        "text": "對規則的質疑能否改為一項具體服務，讓成果成為協商依據？",
+        "source": "課堂講義〈十神互動〉、〈十神與六親〉",
+        "question": "最近哪件事符合這個描述？有沒有相反的例子？",
+        "status": "假設",
+        "domain": "none",
+        "target": "none",
+        "custom": "",
+        "rules": [
+          {
+            "a": "傷官",
+            "type": "present",
+            "b": "",
+            "mode": "all",
+            "layer": 0
+          },
+          {
+            "a": "正官",
+            "type": "present",
+            "b": "",
+            "mode": "all",
+            "layer": 0
+          },
+          {
+            "a": "財星",
+            "type": "present",
+            "b": "",
+            "mode": "all",
+            "layer": 0
+          }
+        ]
+      }
+    },
+    {
+      "pid": "10a010a0-6600-4000-8000-000000000080",
+      "category": "課堂案例",
+      "body": {
+        "name": "食傷俱現",
+        "level": 6,
+        "text": "語氣可以溫和，觀點也可以犀利。想想你何時會保留意見，何時會直接指出問題。",
+        "source": "課堂講義〈十神互動〉、〈十神與六親〉",
+        "question": "最近哪件事符合這個描述？有沒有相反的例子？",
+        "status": "假設",
+        "domain": "none",
+        "target": "none",
+        "custom": "",
+        "rules": [
+          {
+            "a": "食神",
+            "type": "present",
+            "b": "",
+            "mode": "all",
+            "layer": 0
+          },
+          {
+            "a": "傷官",
+            "type": "present",
+            "b": "",
+            "mode": "all",
+            "layer": 0
+          }
+        ]
+      }
+    },
+    {
+      "pid": "10a010a0-6600-4000-8000-000000000200",
+      "category": "事象途徑",
+      "body": {
+        "name": "比劫 → 財星 · 收入",
+        "level": 6,
+        "text": "可回想是否曾投入勞力與時間換取報酬。",
+        "source": "上傳教材《十神組合》卷四 頁340–342",
+        "question": "最近哪件事符合這個描述？有沒有相反的例子？",
+        "status": "假設",
+        "domain": "none",
+        "target": "none",
+        "custom": "",
+        "rules": [
+          {
+            "a": "比劫",
+            "type": "present",
+            "b": "",
+            "mode": "all",
+            "layer": 0
+          },
+          {
+            "a": "財星",
+            "type": "present",
+            "b": "",
+            "mode": "all",
+            "layer": 0
+          }
+        ]
+      }
+    },
+    {
+      "pid": "10a010a0-6600-4000-8000-000000000201",
+      "category": "事象途徑",
+      "body": {
+        "name": "食傷 → 財星 · 收入",
+        "level": 6,
+        "text": "可回想是否曾用教學、創作或技術提供服務。",
+        "source": "上傳教材《十神組合》卷四 頁340–342",
+        "question": "最近哪件事符合這個描述？有沒有相反的例子？",
+        "status": "假設",
+        "domain": "none",
+        "target": "none",
+        "custom": "",
+        "rules": [
+          {
+            "a": "食傷",
+            "type": "present",
+            "b": "",
+            "mode": "all",
+            "layer": 0
+          },
+          {
+            "a": "財星",
+            "type": "present",
+            "b": "",
+            "mode": "all",
+            "layer": 0
+          }
+        ]
+      }
+    },
+    {
+      "pid": "10a010a0-6600-4000-8000-000000000202",
+      "category": "事象途徑",
+      "body": {
+        "name": "財星 → 財星 · 收入",
+        "level": 6,
+        "text": "可回想是否曾運用既有資產產生收入。",
+        "source": "上傳教材《十神組合》卷四 頁340–342",
+        "question": "最近哪件事符合這個描述？有沒有相反的例子？",
+        "status": "假設",
+        "domain": "none",
+        "target": "none",
+        "custom": "",
+        "rules": [
+          {
+            "a": "財星",
+            "type": "godCount",
+            "b": "至少2柱",
+            "mode": "all",
+            "layer": 0
+          }
+        ]
+      }
+    },
+    {
+      "pid": "10a010a0-6600-4000-8000-000000000203",
+      "category": "事象途徑",
+      "body": {
+        "name": "官殺 → 財星 · 收入",
+        "level": 6,
+        "text": "可回想是否曾透過職務取得報酬。",
+        "source": "上傳教材《十神組合》卷四 頁340–342",
+        "question": "最近哪件事符合這個描述？有沒有相反的例子？",
+        "status": "假設",
+        "domain": "none",
+        "target": "none",
+        "custom": "",
+        "rules": [
+          {
+            "a": "官殺",
+            "type": "present",
+            "b": "",
+            "mode": "all",
+            "layer": 0
+          },
+          {
+            "a": "財星",
+            "type": "present",
+            "b": "",
+            "mode": "all",
+            "layer": 0
+          }
+        ]
+      }
+    },
+    {
+      "pid": "10a010a0-6600-4000-8000-000000000204",
+      "category": "事象途徑",
+      "body": {
+        "name": "印星 → 財星 · 收入",
+        "level": 6,
+        "text": "可回想是否曾靠品質與信譽取得委託。",
+        "source": "上傳教材《十神組合》卷四 頁340–342",
+        "question": "最近哪件事符合這個描述？有沒有相反的例子？",
+        "status": "假設",
+        "domain": "none",
+        "target": "none",
+        "custom": "",
+        "rules": [
+          {
+            "a": "印星",
+            "type": "present",
+            "b": "",
+            "mode": "all",
+            "layer": 0
+          },
+          {
+            "a": "財星",
+            "type": "present",
+            "b": "",
+            "mode": "all",
+            "layer": 0
+          }
+        ]
+      }
+    },
+    {
+      "pid": "10a010a0-6600-4000-8000-000000000205",
+      "category": "事象途徑",
+      "body": {
+        "name": "比劫 → 官殺 · 責任",
+        "level": 6,
+        "text": "可回想是否曾憑現場投入取得帶隊機會。",
+        "source": "上傳教材《十神組合》卷四 頁340–342",
+        "question": "最近哪件事符合這個描述？有沒有相反的例子？",
+        "status": "假設",
+        "domain": "none",
+        "target": "none",
+        "custom": "",
+        "rules": [
+          {
+            "a": "比劫",
+            "type": "present",
+            "b": "",
+            "mode": "all",
+            "layer": 0
+          },
+          {
+            "a": "官殺",
+            "type": "present",
+            "b": "",
+            "mode": "all",
+            "layer": 0
+          }
+        ]
+      }
+    },
+    {
+      "pid": "10a010a0-6600-4000-8000-000000000206",
+      "category": "事象途徑",
+      "body": {
+        "name": "食傷 → 官殺 · 責任",
+        "level": 6,
+        "text": "可回想是否曾以考試或專業能力承擔職務。",
+        "source": "上傳教材《十神組合》卷四 頁340–342",
+        "question": "最近哪件事符合這個描述？有沒有相反的例子？",
+        "status": "假設",
+        "domain": "none",
+        "target": "none",
+        "custom": "",
+        "rules": [
+          {
+            "a": "食傷",
+            "type": "present",
+            "b": "",
+            "mode": "all",
+            "layer": 0
+          },
+          {
+            "a": "官殺",
+            "type": "present",
+            "b": "",
+            "mode": "all",
+            "layer": 0
+          }
+        ]
+      }
+    },
+    {
+      "pid": "10a010a0-6600-4000-8000-000000000207",
+      "category": "事象途徑",
+      "body": {
+        "name": "財星 → 官殺 · 責任",
+        "level": 6,
+        "text": "可回想是否曾用資源組織團隊。",
+        "source": "上傳教材《十神組合》卷四 頁340–342",
+        "question": "最近哪件事符合這個描述？有沒有相反的例子？",
+        "status": "假設",
+        "domain": "none",
+        "target": "none",
+        "custom": "",
+        "rules": [
+          {
+            "a": "財星",
+            "type": "present",
+            "b": "",
+            "mode": "all",
+            "layer": 0
+          },
+          {
+            "a": "官殺",
+            "type": "present",
+            "b": "",
+            "mode": "all",
+            "layer": 0
+          }
+        ]
+      }
+    },
+    {
+      "pid": "10a010a0-6600-4000-8000-000000000208",
+      "category": "事象途徑",
+      "body": {
+        "name": "官殺 → 官殺 · 責任",
+        "level": 6,
+        "text": "可回想是否曾從既有職責擴大管理範圍。",
+        "source": "上傳教材《十神組合》卷四 頁340–342",
+        "question": "最近哪件事符合這個描述？有沒有相反的例子？",
+        "status": "假設",
+        "domain": "none",
+        "target": "none",
+        "custom": "",
+        "rules": [
+          {
+            "a": "官殺",
+            "type": "godCount",
+            "b": "至少2柱",
+            "mode": "all",
+            "layer": 0
+          }
+        ]
+      }
+    },
+    {
+      "pid": "10a010a0-6600-4000-8000-000000000209",
+      "category": "事象途徑",
+      "body": {
+        "name": "印星 → 官殺 · 責任",
+        "level": 6,
+        "text": "可回想是否曾因公信力而受託。",
+        "source": "上傳教材《十神組合》卷四 頁340–342",
+        "question": "最近哪件事符合這個描述？有沒有相反的例子？",
+        "status": "假設",
+        "domain": "none",
+        "target": "none",
+        "custom": "",
+        "rules": [
+          {
+            "a": "印星",
+            "type": "present",
+            "b": "",
+            "mode": "all",
+            "layer": 0
+          },
+          {
+            "a": "官殺",
+            "type": "present",
+            "b": "",
+            "mode": "all",
+            "layer": 0
+          }
+        ]
+      }
+    },
+    {
+      "pid": "10a010a0-6600-4000-8000-000000000210",
+      "category": "事象途徑",
+      "body": {
+        "name": "比劫 → 食傷 · 技能",
+        "level": 6,
+        "text": "可回想是否曾在反覆練習中發現自己的能力。",
+        "source": "上傳教材《十神組合》卷四 頁340–342，按表內食傷欄歸類，頁341標題作印星",
+        "question": "最近哪件事符合這個描述？有沒有相反的例子？",
+        "status": "假設",
+        "domain": "none",
+        "target": "none",
+        "custom": "",
+        "rules": [
+          {
+            "a": "比劫",
+            "type": "present",
+            "b": "",
+            "mode": "all",
+            "layer": 0
+          },
+          {
+            "a": "食傷",
+            "type": "present",
+            "b": "",
+            "mode": "all",
+            "layer": 0
+          }
+        ]
+      }
+    },
+    {
+      "pid": "10a010a0-6600-4000-8000-000000000211",
+      "category": "事象途徑",
+      "body": {
+        "name": "食傷 → 食傷 · 技能",
+        "level": 6,
+        "text": "可回想是否曾從既有技能延伸新技術。",
+        "source": "上傳教材《十神組合》卷四 頁340–342，按表內食傷欄歸類，頁341標題作印星",
+        "question": "最近哪件事符合這個描述？有沒有相反的例子？",
+        "status": "假設",
+        "domain": "none",
+        "target": "none",
+        "custom": "",
+        "rules": [
+          {
+            "a": "食傷",
+            "type": "godCount",
+            "b": "至少2柱",
+            "mode": "all",
+            "layer": 0
+          }
+        ]
+      }
+    },
+    {
+      "pid": "10a010a0-6600-4000-8000-000000000212",
+      "category": "事象途徑",
+      "body": {
+        "name": "財星 → 食傷 · 技能",
+        "level": 6,
+        "text": "可回想是否曾投入學費、設備與研發。",
+        "source": "上傳教材《十神組合》卷四 頁340–342，按表內食傷欄歸類，頁341標題作印星",
+        "question": "最近哪件事符合這個描述？有沒有相反的例子？",
+        "status": "假設",
+        "domain": "none",
+        "target": "none",
+        "custom": "",
+        "rules": [
+          {
+            "a": "財星",
+            "type": "present",
+            "b": "",
+            "mode": "all",
+            "layer": 0
+          },
+          {
+            "a": "食傷",
+            "type": "present",
+            "b": "",
+            "mode": "all",
+            "layer": 0
+          }
+        ]
+      }
+    },
+    {
+      "pid": "10a010a0-6600-4000-8000-000000000213",
+      "category": "事象途徑",
+      "body": {
+        "name": "官殺 → 食傷 · 技能",
+        "level": 6,
+        "text": "可回想是否曾從工作歷練學會解題。",
+        "source": "上傳教材《十神組合》卷四 頁340–342，按表內食傷欄歸類，頁341標題作印星",
+        "question": "最近哪件事符合這個描述？有沒有相反的例子？",
+        "status": "假設",
+        "domain": "none",
+        "target": "none",
+        "custom": "",
+        "rules": [
+          {
+            "a": "官殺",
+            "type": "present",
+            "b": "",
+            "mode": "all",
+            "layer": 0
+          },
+          {
+            "a": "食傷",
+            "type": "present",
+            "b": "",
+            "mode": "all",
+            "layer": 0
+          }
+        ]
+      }
+    },
+    {
+      "pid": "10a010a0-6600-4000-8000-000000000214",
+      "category": "事象途徑",
+      "body": {
+        "name": "印星 → 食傷 · 技能",
+        "level": 6,
+        "text": "可回想是否曾用理念帶動學習與創新。",
+        "source": "上傳教材《十神組合》卷四 頁340–342，按表內食傷欄歸類，頁341標題作印星",
+        "question": "最近哪件事符合這個描述？有沒有相反的例子？",
+        "status": "假設",
+        "domain": "none",
+        "target": "none",
+        "custom": "",
+        "rules": [
+          {
+            "a": "印星",
+            "type": "present",
+            "b": "",
+            "mode": "all",
+            "layer": 0
+          },
+          {
+            "a": "食傷",
+            "type": "present",
+            "b": "",
+            "mode": "all",
+            "layer": 0
+          }
+        ]
+      }
+    },
+    {
+      "pid": "10a010a0-6600-4000-8000-000000000215",
+      "category": "事象途徑",
+      "body": {
+        "name": "比劫 → 印星 · 信譽",
+        "level": 6,
+        "text": "可回想是否曾藉實際服務建立信任。",
+        "source": "上傳教材《十神組合》卷四 頁340–342",
+        "question": "最近哪件事符合這個描述？有沒有相反的例子？",
+        "status": "假設",
+        "domain": "none",
+        "target": "none",
+        "custom": "",
+        "rules": [
+          {
+            "a": "比劫",
+            "type": "present",
+            "b": "",
+            "mode": "all",
+            "layer": 0
+          },
+          {
+            "a": "印星",
+            "type": "present",
+            "b": "",
+            "mode": "all",
+            "layer": 0
+          }
+        ]
+      }
+    },
+    {
+      "pid": "10a010a0-6600-4000-8000-000000000216",
+      "category": "事象途徑",
+      "body": {
+        "name": "食傷 → 印星 · 信譽",
+        "level": 6,
+        "text": "可回想是否曾傳授知識或技術回饋社群。",
+        "source": "上傳教材《十神組合》卷四 頁340–342",
+        "question": "最近哪件事符合這個描述？有沒有相反的例子？",
+        "status": "假設",
+        "domain": "none",
+        "target": "none",
+        "custom": "",
+        "rules": [
+          {
+            "a": "食傷",
+            "type": "present",
+            "b": "",
+            "mode": "all",
+            "layer": 0
+          },
+          {
+            "a": "印星",
+            "type": "present",
+            "b": "",
+            "mode": "all",
+            "layer": 0
+          }
+        ]
+      }
+    },
+    {
+      "pid": "10a010a0-6600-4000-8000-000000000217",
+      "category": "事象途徑",
+      "body": {
+        "name": "財星 → 印星 · 信譽",
+        "level": 6,
+        "text": "可回想是否曾投入物資支持公益。",
+        "source": "上傳教材《十神組合》卷四 頁340–342",
+        "question": "最近哪件事符合這個描述？有沒有相反的例子？",
+        "status": "假設",
+        "domain": "none",
+        "target": "none",
+        "custom": "",
+        "rules": [
+          {
+            "a": "財星",
+            "type": "present",
+            "b": "",
+            "mode": "all",
+            "layer": 0
+          },
+          {
+            "a": "印星",
+            "type": "present",
+            "b": "",
+            "mode": "all",
+            "layer": 0
+          }
+        ]
+      }
+    },
+    {
+      "pid": "10a010a0-6600-4000-8000-000000000218",
+      "category": "事象途徑",
+      "body": {
+        "name": "官殺 → 印星 · 信譽",
+        "level": 6,
+        "text": "可回想是否曾在職責內維護公平。",
+        "source": "上傳教材《十神組合》卷四 頁340–342",
+        "question": "最近哪件事符合這個描述？有沒有相反的例子？",
+        "status": "假設",
+        "domain": "none",
+        "target": "none",
+        "custom": "",
+        "rules": [
+          {
+            "a": "官殺",
+            "type": "present",
+            "b": "",
+            "mode": "all",
+            "layer": 0
+          },
+          {
+            "a": "印星",
+            "type": "present",
+            "b": "",
+            "mode": "all",
+            "layer": 0
+          }
+        ]
+      }
+    },
+    {
+      "pid": "10a010a0-6600-4000-8000-000000000219",
+      "category": "事象途徑",
+      "body": {
+        "name": "印星 → 印星 · 信譽",
+        "level": 6,
+        "text": "可回想是否曾以長期信用帶動他人參與。",
+        "source": "上傳教材《十神組合》卷四 頁340–342",
+        "question": "最近哪件事符合這個描述？有沒有相反的例子？",
+        "status": "假設",
+        "domain": "none",
+        "target": "none",
+        "custom": "",
+        "rules": [
+          {
+            "a": "印星",
+            "type": "godCount",
+            "b": "至少2柱",
+            "mode": "all",
+            "layer": 0
+          }
+        ]
+      }
+    },
+    {
+      "pid": "10a010a0-6600-4000-8000-000000000220",
+      "category": "事象途徑",
+      "body": {
+        "name": "比劫 → 比劫 · 自我成長",
+        "level": 6,
+        "text": "可回想是否曾透過實作與訓練挑戰自己。",
+        "source": "上傳教材《十神組合》卷四 頁340–342",
+        "question": "最近哪件事符合這個描述？有沒有相反的例子？",
+        "status": "假設",
+        "domain": "none",
+        "target": "none",
+        "custom": "",
+        "rules": [
+          {
+            "a": "比劫",
+            "type": "godCount",
+            "b": "至少2柱",
+            "mode": "all",
+            "layer": 0
+          }
+        ]
+      }
+    },
+    {
+      "pid": "10a010a0-6600-4000-8000-000000000221",
+      "category": "事象途徑",
+      "body": {
+        "name": "食傷 → 比劫 · 自我成長",
+        "level": 6,
+        "text": "可回想是否曾透過琴棋書畫或研究得到滿足。",
+        "source": "上傳教材《十神組合》卷四 頁340–342",
+        "question": "最近哪件事符合這個描述？有沒有相反的例子？",
+        "status": "假設",
+        "domain": "none",
+        "target": "none",
+        "custom": "",
+        "rules": [
+          {
+            "a": "食傷",
+            "type": "present",
+            "b": "",
+            "mode": "all",
+            "layer": 0
+          },
+          {
+            "a": "比劫",
+            "type": "present",
+            "b": "",
+            "mode": "all",
+            "layer": 0
+          }
+        ]
+      }
+    },
+    {
+      "pid": "10a010a0-6600-4000-8000-000000000222",
+      "category": "事象途徑",
+      "body": {
+        "name": "財星 → 比劫 · 自我成長",
+        "level": 6,
+        "text": "可回想是否曾使用工具與資源改善生活。",
+        "source": "上傳教材《十神組合》卷四 頁340–342",
+        "question": "最近哪件事符合這個描述？有沒有相反的例子？",
+        "status": "假設",
+        "domain": "none",
+        "target": "none",
+        "custom": "",
+        "rules": [
+          {
+            "a": "財星",
+            "type": "present",
+            "b": "",
+            "mode": "all",
+            "layer": 0
+          },
+          {
+            "a": "比劫",
+            "type": "present",
+            "b": "",
+            "mode": "all",
+            "layer": 0
+          }
+        ]
+      }
+    },
+    {
+      "pid": "10a010a0-6600-4000-8000-000000000223",
+      "category": "事象途徑",
+      "body": {
+        "name": "官殺 → 比劫 · 自我成長",
+        "level": 6,
+        "text": "可回想是否曾用職務要求磨練自律。",
+        "source": "上傳教材《十神組合》卷四 頁340–342",
+        "question": "最近哪件事符合這個描述？有沒有相反的例子？",
+        "status": "假設",
+        "domain": "none",
+        "target": "none",
+        "custom": "",
+        "rules": [
+          {
+            "a": "官殺",
+            "type": "present",
+            "b": "",
+            "mode": "all",
+            "layer": 0
+          },
+          {
+            "a": "比劫",
+            "type": "present",
+            "b": "",
+            "mode": "all",
+            "layer": 0
+          }
+        ]
+      }
+    },
+    {
+      "pid": "10a010a0-6600-4000-8000-000000000224",
+      "category": "事象途徑",
+      "body": {
+        "name": "印星 → 比劫 · 自我成長",
+        "level": 6,
+        "text": "可回想是否曾透過信念與價值觀穩定自己。",
+        "source": "上傳教材《十神組合》卷四 頁340–342",
+        "question": "最近哪件事符合這個描述？有沒有相反的例子？",
+        "status": "假設",
+        "domain": "none",
+        "target": "none",
+        "custom": "",
+        "rules": [
+          {
+            "a": "印星",
+            "type": "present",
+            "b": "",
+            "mode": "all",
+            "layer": 0
+          },
+          {
+            "a": "比劫",
+            "type": "present",
+            "b": "",
+            "mode": "all",
+            "layer": 0
+          }
+        ]
+      }
+    },
+    {
+      "pid": "10a010a0-6600-4000-8000-000000000090",
+      "category": "扶抑",
+      "body": {
+        "name": "偏弱 · 官殺偏強",
+        "level": 6,
+        "text": "先核實是否為主因。先查印能否承接壓力並生身，再看比劫能否分擔。",
+        "source": "《圖解八字》扶抑與從化，頁148–151",
+        "question": "最近哪件事符合這個描述？有沒有相反的例子？",
+        "status": "假設",
+        "domain": "none",
+        "target": "none",
+        "custom": "",
+        "rules": [
+          {
+            "a": "日主",
+            "type": "force",
+            "b": "偏弱",
+            "mode": "all",
+            "layer": 0
+          },
+          {
+            "a": "官殺",
+            "type": "force",
+            "b": "偏強",
+            "mode": "all",
+            "layer": 0
+          }
+        ]
+      }
+    },
+    {
+      "pid": "10a010a0-6600-4000-8000-000000000091",
+      "category": "扶抑",
+      "body": {
+        "name": "偏弱 · 財星偏強",
+        "level": 6,
+        "text": "先核實是否為主因。先查比劫能否分擔資源管理，次查印能否生身。",
+        "source": "《圖解八字》扶抑與從化，頁148–151",
+        "question": "最近哪件事符合這個描述？有沒有相反的例子？",
+        "status": "假設",
+        "domain": "none",
+        "target": "none",
+        "custom": "",
+        "rules": [
+          {
+            "a": "日主",
+            "type": "force",
+            "b": "偏弱",
+            "mode": "all",
+            "layer": 0
+          },
+          {
+            "a": "財星",
+            "type": "force",
+            "b": "偏強",
+            "mode": "all",
+            "layer": 0
+          }
+        ]
+      }
+    },
+    {
+      "pid": "10a010a0-6600-4000-8000-000000000092",
+      "category": "扶抑",
+      "body": {
+        "name": "偏弱 · 食傷偏強",
+        "level": 6,
+        "text": "先核實是否為主因。先看印能否節制過度投入並生身，再看比劫有無支援。",
+        "source": "《圖解八字》扶抑與從化，頁148–151",
+        "question": "最近哪件事符合這個描述？有沒有相反的例子？",
+        "status": "假設",
+        "domain": "none",
+        "target": "none",
+        "custom": "",
+        "rules": [
+          {
+            "a": "日主",
+            "type": "force",
+            "b": "偏弱",
+            "mode": "all",
+            "layer": 0
+          },
+          {
+            "a": "食傷",
+            "type": "force",
+            "b": "偏強",
+            "mode": "all",
+            "layer": 0
+          }
+        ]
+      }
+    },
+    {
+      "pid": "10a010a0-6600-4000-8000-000000000093",
+      "category": "扶抑",
+      "body": {
+        "name": "偏強 · 印星偏強",
+        "level": 6,
+        "text": "先核實是否為主因。先看財能否制印，再查食傷能否洩秀。官殺若轉而生印，須另評估。",
+        "source": "《圖解八字》扶抑與從化，頁148–151",
+        "question": "最近哪件事符合這個描述？有沒有相反的例子？",
+        "status": "假設",
+        "domain": "none",
+        "target": "none",
+        "custom": "",
+        "rules": [
+          {
+            "a": "日主",
+            "type": "force",
+            "b": "偏強",
+            "mode": "all",
+            "layer": 0
+          },
+          {
+            "a": "印星",
+            "type": "force",
+            "b": "偏強",
+            "mode": "all",
+            "layer": 0
+          }
+        ]
+      }
+    },
+    {
+      "pid": "10a010a0-6600-4000-8000-000000000094",
+      "category": "扶抑",
+      "body": {
+        "name": "偏強 · 比劫偏強",
+        "level": 6,
+        "text": "先核實是否為主因。先查官殺能否制約，再看食傷與財有無承接。",
+        "source": "《圖解八字》扶抑與從化，頁148–151",
+        "question": "最近哪件事符合這個描述？有沒有相反的例子？",
+        "status": "假設",
+        "domain": "none",
+        "target": "none",
+        "custom": "",
+        "rules": [
+          {
+            "a": "日主",
+            "type": "force",
+            "b": "偏強",
+            "mode": "all",
+            "layer": 0
+          },
+          {
+            "a": "比劫",
+            "type": "force",
+            "b": "偏強",
+            "mode": "all",
+            "layer": 0
+          }
+        ]
+      }
+    }
+  ]
+}

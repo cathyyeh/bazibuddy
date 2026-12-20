@@ -1,0 +1,50 @@
+[
+  {
+    "name": "analysis_runs",
+    "sql": "CREATE TABLE analysis_runs(\n owner_id TEXT NOT NULL,id TEXT NOT NULL,profile TEXT NOT NULL,year INTEGER NOT NULL,\n version TEXT NOT NULL,snapshot TEXT NOT NULL,created INTEGER NOT NULL,\n PRIMARY KEY(owner_id,id), UNIQUE(owner_id,profile,year,version),\n FOREIGN KEY(owner_id,profile) REFERENCES chart_profiles(owner_id,id) ON DELETE CASCADE\n)"
+  },
+  {
+    "name": "buddy_ai_budget",
+    "sql": "CREATE TABLE buddy_ai_budget (day TEXT PRIMARY KEY, used INTEGER NOT NULL)"
+  },
+  {
+    "name": "chart_profiles",
+    "sql": "CREATE TABLE chart_profiles(\n owner_id TEXT NOT NULL, id TEXT NOT NULL, chart TEXT NOT NULL, created INTEGER NOT NULL,\n PRIMARY KEY(owner_id,id)\n)"
+  },
+  {
+    "name": "claim_reviews",
+    "sql": "CREATE TABLE claim_reviews(\n owner_id TEXT NOT NULL,run TEXT NOT NULL,code TEXT NOT NULL,event TEXT NOT NULL,\n rating TEXT NOT NULL,created INTEGER NOT NULL,PRIMARY KEY(owner_id,run,code,event),\n FOREIGN KEY(owner_id,run,code) REFERENCES claims(owner_id,run,code) ON DELETE CASCADE,\n FOREIGN KEY(owner_id,event) REFERENCES life_events(owner_id,id) ON DELETE CASCADE\n)"
+  },
+  {
+    "name": "claims",
+    "sql": "CREATE TABLE claims(\n owner_id TEXT NOT NULL,run TEXT NOT NULL,code TEXT NOT NULL,body TEXT NOT NULL,\n PRIMARY KEY(owner_id,run,code),\n FOREIGN KEY(owner_id,run) REFERENCES analysis_runs(owner_id,id) ON DELETE CASCADE\n)"
+  },
+  {
+    "name": "life_events",
+    "sql": "CREATE TABLE life_events(\n owner_id TEXT NOT NULL,id TEXT NOT NULL,profile TEXT NOT NULL,code TEXT NOT NULL,\n period TEXT NOT NULL,outcome TEXT NOT NULL,note TEXT NOT NULL,seen INTEGER NOT NULL,created INTEGER NOT NULL, domain TEXT NOT NULL DEFAULT '', kind TEXT NOT NULL DEFAULT '', subject TEXT NOT NULL DEFAULT '未註記', title TEXT NOT NULL DEFAULT '', updated INTEGER,\n PRIMARY KEY(owner_id,id), UNIQUE(owner_id,profile,code,period),\n FOREIGN KEY(owner_id,profile) REFERENCES chart_profiles(owner_id,id) ON DELETE CASCADE\n)"
+  },
+  {
+    "name": "observations",
+    "sql": "CREATE TABLE observations (\n owner_id TEXT NOT NULL,\n id TEXT NOT NULL,\n reading_id TEXT NOT NULL,\n outcome TEXT NOT NULL,\n occurred TEXT,\n note TEXT NOT NULL,\n created INTEGER NOT NULL,\n PRIMARY KEY(owner_id,id),\n FOREIGN KEY(owner_id,reading_id) REFERENCES readings(owner_id,id) ON DELETE CASCADE\n)"
+  },
+  {
+    "name": "pattern_revisions",
+    "sql": "CREATE TABLE pattern_revisions (\n seq INTEGER PRIMARY KEY AUTOINCREMENT,\n owner_id TEXT NOT NULL,\n pid TEXT NOT NULL,\n rev INTEGER NOT NULL,\n enabled INTEGER NOT NULL,\n body TEXT NOT NULL,\n created INTEGER NOT NULL,\n UNIQUE(owner_id,pid,rev)\n)"
+  },
+  {
+    "name": "readings",
+    "sql": "CREATE TABLE readings (\n owner_id TEXT NOT NULL,\n id TEXT NOT NULL,\n session_id TEXT NOT NULL,\n chart TEXT NOT NULL,\n question TEXT NOT NULL,\n answer TEXT NOT NULL,\n year INTEGER NOT NULL,\n version TEXT NOT NULL,\n created INTEGER NOT NULL,\n PRIMARY KEY(owner_id,id)\n)"
+  },
+  {
+    "name": "self_notes",
+    "sql": "CREATE TABLE self_notes (\n owner_id TEXT NOT NULL, profile TEXT NOT NULL, id TEXT NOT NULL,\n topic INTEGER NOT NULL, statement TEXT NOT NULL, verdict TEXT NOT NULL,\n reference TEXT NOT NULL, created INTEGER NOT NULL, updated INTEGER NOT NULL,\n PRIMARY KEY(owner_id,profile,id),\n FOREIGN KEY(owner_id,profile) REFERENCES chart_profiles(owner_id,id) ON DELETE CASCADE\n)"
+  },
+  {
+    "name": "trial_choices",
+    "sql": "CREATE TABLE trial_choices (\n owner_id TEXT NOT NULL, event TEXT NOT NULL, category TEXT NOT NULL, annual INTEGER NOT NULL,\n signal INTEGER NOT NULL, observed INTEGER NOT NULL, blind INTEGER NOT NULL,\n version TEXT NOT NULL, accepted INTEGER NOT NULL,\n PRIMARY KEY(owner_id,event),\n UNIQUE(owner_id,category,annual),\n FOREIGN KEY(owner_id,event) REFERENCES life_events(owner_id,id) ON DELETE CASCADE\n)"
+  },
+  {
+    "name": "trial_preferences",
+    "sql": "CREATE TABLE trial_preferences (\n owner_id TEXT PRIMARY KEY,\n profile TEXT NOT NULL,\n FOREIGN KEY(owner_id,profile) REFERENCES chart_profiles(owner_id,id) ON DELETE CASCADE\n)"
+  }
+]

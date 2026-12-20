@@ -1,0 +1,42 @@
+{
+  "nodes": 172,
+  "edges": 660,
+  "nodeTypes": {
+    "element": 5,
+    "stage": 12,
+    "god": 10,
+    "stem": 10,
+    "branch": 12,
+    "role": 12,
+    "example": 8,
+    "rule": 52,
+    "pattern": 8,
+    "event": 6,
+    "hypothesis": 4,
+    "season": 5,
+    "persona": 28
+  },
+  "relations": {
+    "生": 25,
+    "尅": 25,
+    "屬": 22,
+    "藏": 28,
+    "視為": 100,
+    "寄生": 120,
+    "取象": 25,
+    "起點": 8,
+    "終點": 8,
+    "需要": 114,
+    "候選五行": 21,
+    "必要條件": 21,
+    "檢查": 50,
+    "核對": 5,
+    "月令": 60,
+    "性格線索": 28
+  },
+  "analysis": "2.0-alpha.3-impact1-persona2-job1-ten1-",
+  "classStats": "2.0-alpha.3-class1",
+  "classicTemplates": 16,
+  "templates": 157,
+  "tables": 12
+}

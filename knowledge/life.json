@@ -1,0 +1,15 @@
+{
+ "domains":{
+  "health":["健康",{"check":"健康檢查","diagnosis":"確診","treatment":"治療","surgery":"手術","stay":"住院","recovery":"康復／復健","habit":"生活習慣改變"}],
+  "marriage":["婚姻與感情",{"meet":"相識／交往","engage":"訂婚","marry":"結婚","apart":"分居","breakup":"分手","divorce":"離婚","remarry":"再婚","loss":"喪偶"}],
+  "school":["求學與進修",{"start":"入學","exam":"考試／錄取","abroad":"留學","transfer":"轉學／轉系","pause":"休學／復學","degree":"畢業","training":"進修","certificate":"證照"}],
+  "work":["工作與升遷",{"start":"入職","promotion":"升遷","raise":"加薪","lead":"接任主管","assignment":"外派","leave":"留職停薪","resign":"主動離職","retire":"退休","career":"轉換跑道"}],
+  "business":["創業",{"start":"開始創業","company":"成立公司","partner":"合夥","fund":"募資","product":"推出產品","expand":"擴展事業","exit":"結束營業／退場"}],
+  "wealth":["財富與資產",{"income":"收入變動","investment":"投資","purchase":"購屋／置產","sale":"出售資產","inherit":"繼承／贈與","debt":"借貸／還款","loss":"財務損失","goal":"達成儲蓄目標"}],
+  "hobby":["興趣與琴棋書畫",{"music":"琴・樂器與音樂","chess":"棋・棋藝","writing":"書・書法","painting":"畫・繪畫","read":"閱讀與寫作","sport":"運動","travel":"旅行","photo":"攝影","craft":"手作","perform":"展演／比賽"}],
+  "family":["原生家庭",{"move":"家庭搬遷","parents":"父母關係改變","finance":"家中經濟改變","care":"家庭照顧","away":"離家／返家","change":"家庭成員變動","relationship":"家庭關係轉變"}],
+  "kin":["六親",{"birth":"出生／添丁","school":"求學／畢業","marry":"婚姻變動","work":"工作變動","health":"健康變化","care":"照顧與陪伴","relationship":"關係變化","loss":"親人離世"}],
+  "other":["其他人生事件",{"move":"搬家／移居","growth":"心靈成長","volunteer":"志工服務","award":"獲獎／里程碑"}]
+ },
+ "subjects":["本人","全家","父母","父親","母親","兄弟","姊妹","配偶／伴侶","兒子","女兒","子女","祖父","祖母","外祖父","外祖母","孫輩","其他親屬","其他","未註記"]
+}

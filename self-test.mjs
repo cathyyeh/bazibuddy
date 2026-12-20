@@ -1,0 +1,66 @@
+import {DatabaseSync} from 'node:sqlite'
+import {readFileSync} from 'node:fs'
+import assert from 'node:assert/strict'
+const db=new DatabaseSync(':memory:')
+db.exec(readFileSync('drizzle/0000_journal.sql','utf8'))
+const DB={prepare:q=>({bind:(...args)=>({all:()=>({results:db.prepare(q).all(...args)}),run:()=>({meta:db.prepare(q).run(...args)})})}),batch:qs=>qs.map(q=>q.run())}
+const call=(user,v,path='')=>worker.fetch(new Request('https://example.test/api/alpha'+path,{headers:{Origin:'https://example.test','Content-Type':'application/json','X-Buddy':'alpha','oai-authenticated-user-id':user},method:v?'POST':'GET',body:JSON.stringify(v)}),{DB})
+import worker from './dist/server/index.js'
+db.exec('PRAGMA foreign_keys=ON;'+readFileSync('drizzle/0001_alpha.sql','utf8'))
+db.exec(readFileSync('drizzle/0002_life_book.sql','utf8'))
+db.exec(readFileSync("drizzle/0003_patterns.sql","utf8"))
+db.exec(readFileSync('drizzle/0004_trial.sql','utf8'))
+db.exec(readFileSync('drizzle/0005_self_notes.sql','utf8'))
+import vm from 'node:vm'
+const app=['lunar','kb','engine','alpha','strength','deck','journal','kin','course','app'].map(n=>readFileSync('public/'+n+'.js','utf8')).join('\n')
+const fetch=(path,opts)=>call('a',opts?.body?JSON.parse(opts.body):undefined,path.slice(10))
+function start(){
+ const elements={}
+ const context=vm.createContext({fetch,assert,crypto,confirm:()=>true,alert:e=>{throw Error(e)},innerWidth:380,window:{scrollTo(){}},document:{body:{classList:{toggle(){},remove(){}}},getElementById:id=>elements[id]??={dataset:{},querySelector:()=>null,showModal(){this.open=true},close(){this.open=false}}}})
+ const ui=s=>vm.runInContext(s,context)
+ ui(app)
+ return {ui,view:()=>elements.app.innerHTML}
+}
+let {ui,view}=start()
+await ui(`edit();$('birth').value='1980-03-04';$('clock').value='06:10';$('sex').value='1';$('alias').value='';$('keep').checked=false;save({preventDefault(){},submitter:{value:'store'}})`)
+assert.match(view(),/已存命盤 · 命盤 1980-03-04/)
+assert.equal(ui('recording'),false)
+const first=ui('linked.id'),pillars=ui('cols.join("")')
+const notes=async (p=first,user='a')=>(await (await call(user,undefined,'?profile='+p+'&self=1')).json()).notes
+const events=async ()=>(await (await call('a',undefined,'?profile='+first)).json()).events
+assert.match(view(),/記自述或事件/)
+assert.equal(ui("A.chatIntent('我的個性')"),false)
+assert.equal(ui("A.chatIntent('我今年會升遷嗎？')"),false)
+await ui("ask('我比較內向，習慣先觀察')")
+assert.match(ui("$('modal').innerHTML"),/新增個人自述.*習慣先觀察/s)
+assert.equal((await notes()).length,0)
+await ui("A.saveMemo(Object.assign($('selfForm'),{topic:{value:'0'},statement:{value:'習慣先觀察'},verdict:{value:'部分符合'}}))")
+const [n]=await notes()
+assert(n.reference&&n.statement==='習慣先觀察')
+assert.equal((await notes(first,'b')).length,0)
+const other=crypto.randomUUID()
+await call('a',{action:'profile',id:other,name:'第二盤',date:'1990-01-01',time:'08:00',sex:0,consent:true})
+assert.equal((await notes(other)).length,0)
+assert.equal((await call('b',{action:'selfDelete',profile:first,id:n.id,updated:n.updated})).status,404)
+await ui("ask('更正我的個性');")
+ui("A.memoForm(0)")
+await ui("A.saveMemo(Object.assign($('selfForm'),{topic:{value:'0'},statement:{value:'新的例子'},verdict:{value:'不符合'}}))")
+const [m]=await notes()
+assert.equal(m.reference,n.reference)
+assert.equal(m.verdict,'不符合')
+assert.equal((await call('a',{action:'selfEdit',profile:first,...n})).status,400)
+ui("Object.assign($('lifeForm'),{kind:{value:'JOB_TRANSFER'},caption:{value:''},subject:{value:'本人'},seen:{value:'0',options:[{}]},yr:{value:'2014'},month:{value:'10'},datePart:{value:''},note:{value:'調回台灣'},domain:{value:'work'},outcome:{value:'有'}})")
+await ui("ask('我在2014年10月轉調回台灣')")
+assert.match(ui("$('modal').innerHTML"),/2014" selected.*10" selected.*JOB_TRANSFER" selected/s)
+await ui("A.saveLife($('lifeForm'),'')")
+assert.equal((await events())[0].period,'2014-10')
+await ui("ask('更正2014年轉調時間')")
+ui('A.memoEvent(0)')
+await ui("$('lifeForm').month.value='09';A.saveLife($('lifeForm'),'"+(await events())[0].id+"')")
+assert.equal((await events()).length,1)
+assert.equal((await events())[0].period,'2014-09')
+await ui("ask('我的個人自述')")
+await ui('A.eraseMemo(0)')
+assert.equal((await notes()).length,0)
+assert.equal(db.prepare('SELECT count(*) n FROM readings').get().n,0)
+console.log('Chat add, edit, verification, original snapshot, private ownership and removal passed')
