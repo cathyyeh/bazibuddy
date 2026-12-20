@@ -1,0 +1,26 @@
+# Cloudflare Workers 設定。部署步驟見 docs/DEPLOY-CLOUDFLARE.md。
+name = "bazibuddy"
+main = "worker/entry.mjs"
+compatibility_date = "2026-12-01"
+compatibility_flags = ["nodejs_compat"]
+
+[build]
+command = "node build.mjs"
+
+[assets]
+directory = "dist/client"
+binding = "ASSETS"
+
+[[d1_databases]]
+binding = "DB"
+database_name = "bazibuddy"
+database_id = "請填入 wrangler d1 create bazibuddy 產生的 ID"
+migrations_dir = "drizzle"
+
+[observability]
+enabled = true
+
+# 秘密設定不要寫在這裡，請用 wrangler secret put：
+# BETTER_AUTH_SECRET、GOOGLE_CLIENT_ID、GOOGLE_CLIENT_SECRET、OPENAI_API_KEY、BUDDY_TRIAL_OWNER
+[vars]
+BETTER_AUTH_URL = "https://bazibuddy.<你的子網域>.workers.dev"

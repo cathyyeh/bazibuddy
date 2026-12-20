@@ -1,0 +1,25 @@
+{
+  "name": "bazibuddy",
+  "version": "1.0.0",
+  "description": "八字 Buddy",
+  "scripts": {
+    "build": "node build.mjs",
+    "verify": "node verify.mjs",
+    "test": "node check-all.mjs",
+    "dev": "wrangler dev",
+    "db:migrate": "wrangler d1 migrations apply bazibuddy --remote",
+    "db:migrate:local": "wrangler d1 migrations apply bazibuddy --local",
+    "deploy": "wrangler deploy",
+    "db:backup": "wrangler d1 export bazibuddy --remote --output=backup.sql"
+  },
+  "dependencies": {
+    "better-auth": "^1.7.31"
+  },
+  "devDependencies": {
+    "wrangler": "^4.176.0"
+  },
+  "private": true,
+  "engines": {
+    "node": ">=22.5"
+  }
+}

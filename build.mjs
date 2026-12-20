@@ -2,8 +2,6 @@ import './sync.mjs'
 import {mkdir,cp,readFile,writeFile} from 'node:fs/promises'
 await mkdir('dist/server',{recursive:true})
 await cp('public','dist/client',{recursive:true})
-await cp('drizzle','dist/.openai/drizzle',{recursive:true})
-await cp('.openai/hosting.json','dist/.openai/hosting.json')
 const read=p=>readFile(p,'utf8')
 const html=JSON.stringify(await read('public/index.html'))
 const code=['const {Solar}=(()=>{const module={exports:{}};',''+await read('public/lunar.js'),'return module.exports})()',await read('public/kb.js'),await read('public/engine.js'),await read('worker/api.mjs'),await read('worker/alpha.mjs'),await read('worker/dialog.mjs')]

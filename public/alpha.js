@@ -123,8 +123,8 @@ const A=(()=>{
  const stamp=t=>new Date(t).toLocaleDateString('zh-TW',{timeZone:'Asia/Taipei'})
  async function api(path='',v){
   const res=await fetch('/api/alpha'+path,v?{method:'POST',headers:{'Content-Type':'application/json','X-Buddy':'alpha'},body:JSON.stringify(v)}:{cache:'no-store'})
-  if(res.status===401)throw Error('請登入同一個 ChatGPT 帳號再試。')
-  if(res.status===403)throw Error('無法確認此頁的登入狀態，請重新開啟八字 Buddy 的私人連結。')
+  if(res.status===401)throw Error('請先登入再試。登入頁：/login')
+  if(res.status===403)throw Error('無法確認此頁的登入狀態，請重新整理或重新登入。')
   const data=await res.json().catch(()=>{throw Error('連線中斷或登入逾時，請重新開啟八字 Buddy。')})
   if(!res.ok)throw Error(data.error||'無法存取私人資料')
   return data
