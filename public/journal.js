@@ -43,7 +43,7 @@ async function loadLog(){
   if(seq!==loadSeq||!$('entryList'))return
   cache=data.readings.map(r=>({...r,profile:JSON.parse(r.chart),checks:data.observations.filter(c=>c.reading_id===r.id)}))
   listLog()
- }catch(e){if(seq===loadSeq&&$('entryList'))$('entryList').innerHTML='<p>未能讀取，請確認已登入再試。</p><a target="_top" href="/signin-with-chatgpt?return_to=/">登入</a> '+btn('重新讀取','loadLog()','outline')}
+ }catch(e){if(seq===loadSeq&&$('entryList'))$('entryList').innerHTML='<p>未能讀取，請確認已登入再試。</p><a target="_top" href="/login?return_to=/">登入</a> '+btn('重新讀取','loadLog()','outline')}
 }
 function listLog(){
  const filters=['全部','待驗證','符合','部分符合','不符合','無法判斷']

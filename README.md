@@ -8,7 +8,7 @@
 |---|---|---|
 | 理解架構 | [開發交接手冊](BaziBuddy-Developer-Handoff.md) | 從命盤事實追到判讀依據、反例與使用者回報 |
 | 內容審核 | [教材索引](references/INDEX.md)、[屬性說明](BaziBuddy-Attributes.md)、[模式清單](exports/patterns.csv) | 依來源檢查解讀、條件及核對問題 |
-| 接手工程 | 下方指令、[部署與驗收](docs/OPERATIONS.md) | 在乾淨環境重建網站與測試資料庫 |
+| 接手工程 | 下方指令、[部署到 Cloudflare](docs/DEPLOY-CLOUDFLARE.md)、[部署與驗收](docs/OPERATIONS.md) | 在乾淨環境重建網站與測試資料庫 |
 | 匯入其他工具 | [圖譜](ontology.json)、[模式](exports/patterns.json)、[範例結果](example/analysis.json) | 保留原始 ID、方向與來源，核對 [計數](example/counts.json) |
 
 ## 在本機重現

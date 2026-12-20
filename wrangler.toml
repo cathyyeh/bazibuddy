@@ -1,0 +1,25 @@
+# Cloudflare Workers 設定。部署步驟見 docs/DEPLOY-CLOUDFLARE.md。
+name = "bazibuddy"
+main = "worker/entry.mjs"
+compatibility_date = "2026-12-01"
+compatibility_flags = ["nodejs_compat"]
+
+[build]
+command = "node build.mjs"
+
+[assets]
+directory = "dist/client"
+binding = "ASSETS"
+
+[[d1_databases]]
+binding = "DB"
+database_name = "bazibuddy"
+database_id = "1bde894e-bd85-475e-b307-30c122c77502"
+migrations_dir = "drizzle"
+
+[observability]
+enabled = true
+
+# 秘密與網址請在 Cloudflare 網頁 Settings → Variables and Secrets 設定（類型選 Secret），
+# 或用 wrangler secret put。不要寫在這裡：deploy 會覆蓋網頁上的一般變數，但會保留 Secret。
+# BETTER_AUTH_URL、BETTER_AUTH_SECRET、GOOGLE_CLIENT_ID、GOOGLE_CLIENT_SECRET、OPENAI_API_KEY、BUDDY_TRIAL_OWNER
